@@ -1,8 +1,8 @@
-
 import 'dart:convert';
 import 'dart:math' as math;
 
 import 'package:altroieri/widgets/horizontal_split_clipper.dart';
+import 'package:altroieri/widgets/vertical_split_clipper.dart';
 import 'package:altroieri/widgets/year_dropdown.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter/widgets.dart';
@@ -26,7 +26,8 @@ class _MapCompareScreenState extends State<MapCompareScreen> {
 
   late TileLayer _rightLayer;
   late TileLayer _leftLayer;
-
+  bool _verticalSplit = false;
+  bool _showOverlay = true;
   final List<String> items = List.generate(20, (i) => '${i + 2000}');
 
   @override
@@ -41,9 +42,7 @@ class _MapCompareScreenState extends State<MapCompareScreen> {
       panBuffer: 0,
       tileDimension: 512,
       tileProvider: NetworkTileProvider(
-        cachingProvider: BuiltInMapCachingProvider.getOrCreateInstance(
-          overrideFreshAge: const Duration(days: 90),
-        ),
+        cachingProvider: BuiltInMapCachingProvider.getOrCreateInstance(overrideFreshAge: const Duration(days: 90)),
       ),
       wmsOptions: WMSTileLayerOptions(
         baseUrl: 'https://www502.regione.toscana.it/ows_ofc/com.rt.wms.RTmap/wms?map=owsofc_rt&',
@@ -52,19 +51,17 @@ class _MapCompareScreenState extends State<MapCompareScreen> {
         format: 'image/png',
         transparent: true,
       ),
-      userAgentPackageName: 'it.esempio.ortofotostoriche',
+      userAgentPackageName: 'org.sgambe33.altroieri',
       minNativeZoom: 10,
       maxNativeZoom: 18,
       minZoom: 10,
-      tileBounds: LatLngBounds(LatLng(42.161724,9.549743), LatLng(44.503397,12.474699)),
+      tileBounds: LatLngBounds(LatLng(42.161724, 9.549743), LatLng(44.503397, 12.474699)),
     );
     _leftLayer = TileLayer(
       panBuffer: 0,
       tileDimension: 512,
       tileProvider: NetworkTileProvider(
-        cachingProvider: BuiltInMapCachingProvider.getOrCreateInstance(
-          overrideFreshAge: const Duration(days: 90),
-        ),
+        cachingProvider: BuiltInMapCachingProvider.getOrCreateInstance(overrideFreshAge: const Duration(days: 90)),
       ),
       wmsOptions: WMSTileLayerOptions(
         baseUrl: 'https://www502.regione.toscana.it/ows_ofc/com.rt.wms.RTmap/wms?map=owsofc_rt&',
@@ -73,11 +70,11 @@ class _MapCompareScreenState extends State<MapCompareScreen> {
         format: 'image/png',
         transparent: true,
       ),
-      userAgentPackageName: 'it.esempio.ortofotostoriche',
+      userAgentPackageName: 'org.sgambe33.altroieri',
       minNativeZoom: 10,
       maxNativeZoom: 18,
       minZoom: 10,
-      tileBounds: LatLngBounds(LatLng(42.161724,9.549743), LatLng(44.503397,12.474699)),
+      tileBounds: LatLngBounds(LatLng(42.161724, 9.549743), LatLng(44.503397, 12.474699)),
     );
   }
 
@@ -96,9 +93,9 @@ class _MapCompareScreenState extends State<MapCompareScreen> {
     final style = await vt.StyleReader(uri: url).read();
     final res = await http.get(Uri.parse(url));
     final json = jsonDecode(utf8.decode(res.bodyBytes)) as Map<String, dynamic>;
-    (json['layers'] as List).retainWhere((l) =>
-    l['type'] == 'symbol' ||
-        (l['type'] == 'line' && l['source-layer'] == 'transportation'));
+    (json['layers'] as List).retainWhere(
+      (l) => l['type'] == 'symbol' || (l['type'] == 'line' && l['source-layer'] == 'transportation'),
+    );
     if (!mounted) return style.dispose();
     setState(() {
       _style = style;
@@ -114,21 +111,33 @@ class _MapCompareScreenState extends State<MapCompareScreen> {
         children: [
           FloatingActionButton(
             elevation: 0,
-            onPressed: () {},
+            onPressed: () {
+              setState(() {
+                _showOverlay = !_showOverlay;
+              });
+            },
             shape: RoundedRectangleBorder(
-              borderRadius: BorderRadiusGeometry.only(
-                topLeft: Radius.circular(15.0),
-                topRight: Radius.circular(15),
-              ),
+              borderRadius: BorderRadiusGeometry.only(topLeft: Radius.circular(15.0), topRight: Radius.circular(15)),
             ),
-            child: Icon(Icons.sync_alt),
+            child: _showOverlay ? Icon(Icons.directions) : Icon(Icons.directions_off),
           ),
           FloatingActionButton(
             elevation: 0,
             onPressed: () {},
             shape: RoundedRectangleBorder(),
+            child: Transform.rotate(angle: _verticalSplit ? math.pi / 2 : 0, child: Icon(Icons.sync_alt)),
+          ),
+          FloatingActionButton(
+            elevation: 0,
+            onPressed: () {
+              setState(() {
+                _verticalSplit = !_verticalSplit;
+                _splitRatio.value = 0.5;
+              });
+            },
+            shape: RoundedRectangleBorder(),
             child: Transform.rotate(
-              angle: math.pi / 2,
+              angle: _verticalSplit ? 0 : math.pi / 2,
               child: Icon(Icons.splitscreen),
             ), //No rotation if horizontal
           ),
@@ -144,37 +153,28 @@ class _MapCompareScreenState extends State<MapCompareScreen> {
             child: const Icon(Icons.access_time_outlined),
           ),
           SizedBox(height: 10.0),
-          FloatingActionButton(
-            elevation: 0.0,
-            onPressed: () {},
-            child: const Icon(Icons.gps_not_fixed),
-          ),
+          FloatingActionButton(elevation: 0.0, onPressed: () {}, child: const Icon(Icons.gps_not_fixed)),
         ],
       ),
       body: LayoutBuilder(
         builder: (context, constraints) {
           final double width = constraints.maxWidth;
+          final double height = constraints.maxHeight;
           return Stack(
             children: [
               FlutterMap(
-                options: const MapOptions(
-                  initialCenter: _initialCenter,
-                  initialZoom: 9.0,
-                  minZoom: 6,
-                  maxZoom: 19,
-                ),
+                options: const MapOptions(initialCenter: _initialCenter, initialZoom: 9.0, minZoom: 6, maxZoom: 19),
                 children: [
                   TileLayer(
-                    urlTemplate:
-                    'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
-                    userAgentPackageName: 'it.esempio.ortofotostoriche',
+                    urlTemplate: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+                    userAgentPackageName: 'org.sgambe33.altroieri',
                   ),
                   _rightLayer,
                   ClipRect(
-                    clipper: HorizontalSplitClipper(_splitRatio),
+                    clipper: _verticalSplit ? VerticalSplitClipper(_splitRatio) : HorizontalSplitClipper(_splitRatio),
                     child: RepaintBoundary(child: _leftLayer),
                   ),
-                  if (_style != null)
+                  if (_style != null && _showOverlay)
                     vt.VectorTileLayer(
                       theme: _roadTheme,
                       tileProviders: _style!.providers,
@@ -187,47 +187,59 @@ class _MapCompareScreenState extends State<MapCompareScreen> {
                 valueListenable: _splitRatio,
                 builder: (context, ratio, _) {
                   final double dividerX = width * ratio;
+                  final double dividerY = height * ratio;
+                  final bool isHorizontalLine = _verticalSplit;
+
                   return Positioned(
-                    left: dividerX - 24,
-                    top: 0,
-                    bottom: 0,
-                    width: 48,
+                    top: isHorizontalLine ? dividerY - 24 : 0,
+                    bottom: isHorizontalLine ? null : 0,
+                    left: isHorizontalLine ? 0 : dividerX - 24,
+                    right: isHorizontalLine ? 0 : null,
+                    width: isHorizontalLine ? null : 48,
+                    height: isHorizontalLine ? 48 : null,
                     child: GestureDetector(
                       behavior: HitTestBehavior.opaque,
-                      onHorizontalDragUpdate: (details) {
-                        _splitRatio.value = (details.globalPosition.dx / width).clamp(0.05, 0.95);
-                      },
+                      onVerticalDragUpdate: isHorizontalLine
+                          ? (details) {
+                              _splitRatio.value = (details.globalPosition.dy / height).clamp(0.05, 0.95);
+                            }
+                          : null,
+                      onHorizontalDragUpdate: !isHorizontalLine
+                          ? (details) {
+                              _splitRatio.value = (details.globalPosition.dx / width).clamp(0.05, 0.95);
+                            }
+                          : null,
                       child: Stack(
                         alignment: Alignment.center,
                         children: [
-                          Container(width: 3, color: Colors.white),
+                          Container(
+                            width: isHorizontalLine ? double.infinity : 3,
+                            height: isHorizontalLine ? 3 : double.infinity,
+                            color: Colors.white,
+                          ),
                           Container(
                             width: 40,
                             height: 40,
                             decoration: BoxDecoration(
                               color: Colors.white,
                               shape: BoxShape.circle,
-                              boxShadow: [
-                                BoxShadow(
-                                  color: Colors.black.withValues(alpha: 0.35),
-                                  blurRadius: 6,
-                                ),
-                              ],
+                              boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.35), blurRadius: 6)],
                             ),
-                            child: Row(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                const Icon(
-                                  Icons.arrow_left,
-                                  color: Colors.black87,
-                                  size: 20,
-                                ),
-                                const Icon(
-                                  Icons.arrow_right,
-                                  color: Colors.black87,
-                                  size: 20,
-                                ),
-                              ],
+                            child: Transform.rotate(
+                              angle: !isHorizontalLine ? math.pi / 2 : 0,
+                              child: Column(
+                                mainAxisAlignment: MainAxisAlignment.center,
+                                children: [
+                                  Transform.rotate(
+                                    angle: math.pi / 2,
+                                    child: const Icon(Icons.arrow_left, color: Colors.black87, size: 20),
+                                  ),
+                                  Transform.rotate(
+                                    angle: math.pi / 2,
+                                    child: const Icon(Icons.arrow_right, color: Colors.black87, size: 20),
+                                  ),
+                                ],
+                              ),
                             ),
                           ),
                         ],
@@ -239,10 +251,8 @@ class _MapCompareScreenState extends State<MapCompareScreen> {
               Padding(
                 padding: EdgeInsetsGeometry.all(20),
                 child: SizedBox(
-                    width: constraints.maxWidth / 3,
-                    child: SearchBar(
-                      leading: Icon(Icons.search),
-                    )
+                  width: constraints.maxWidth / 3,
+                  child: SearchBar(leading: Icon(Icons.search)),
                 ),
               ),
               Positioned(
@@ -256,17 +266,9 @@ class _MapCompareScreenState extends State<MapCompareScreen> {
                     child: Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        YearDropdown(
-                          label: 'Left',
-                          value: 2019,
-                          onChanged: (y) {},
-                        ),
+                        YearDropdown(label: 'Left', value: 2019, onChanged: (y) {}),
                         const SizedBox(width: 30),
-                        YearDropdown(
-                          label: 'Right',
-                          value: 2018,
-                          onChanged: (x) {},
-                        ),
+                        YearDropdown(label: 'Right', value: 2018, onChanged: (x) {}),
                       ],
                     ),
                   ),
