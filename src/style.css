@@ -1,0 +1,106 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+#map {
+  position: fixed;
+  inset: 0;
+  background: #cfd8dc;
+}
+
+#top-left {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 10;
+  width: min(24rem, calc(100% - 2rem));
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  align-items: flex-start;
+}
+
+#top-left .field {
+  width: 100%;
+}
+
+#info {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 10;
+}
+
+#tools {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: flex-end;
+}
+
+#tool-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  /* no gap, so the buttons touch */
+  padding: 0;
+}
+
+#tool-group button {
+  margin: 0;
+  /* BeerCSS adds side margins to nav buttons */
+  border-radius: 0 !important;
+  /* square by default */
+}
+
+#tool-group button:first-child {
+  border-radius: 15px 15px 0 0 !important;
+}
+
+#tool-group button:last-child {
+  border-radius: 0 0 15px 15px !important;
+}
+
+/* static divider placeholder, vertical line in the middle */
+#divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  z-index: 5;
+  background: var(--surface);
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+}
+
+#divider.vertical {
+  top: 0;
+  bottom: 0;
+  left: calc(var(--ratio) * 100%);
+  width: 2px;
+  transform: translateX(-50%);
+  cursor: ew-resize;
+}
+
+#divider.horizontal {
+  left: 0;
+  right: 0;
+  top: calc(var(--ratio) * 100%);
+  height: 2px;
+  transform: translateY(-50%);
+  cursor: ns-resize;
+}
+
+#divider button {
+  flex: none;
+}
