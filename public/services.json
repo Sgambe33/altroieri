@@ -1,0 +1,472 @@
+{
+  "country": "ITALY",
+  "region": "TUSCANY",
+  "provider": "Regione Toscana - GEOscopio",
+  "type": "WMS",
+  "version": "1.3.0",
+  "url": "https://www502.regione.toscana.it/wmsraster/com.rt.wms.RTmap/wms?map=wmsofc",
+  "format": "image/png",
+  "crs": [
+    "EPSG:3857",
+    "EPSG:4326"
+  ],
+  "active": true,
+  "layers": [
+    {
+      "id": "rt_ofc.10k54",
+      "title": "OFC 1954 (volo GAI)",
+      "year": "1954",
+      "attribution": "OFC54 Regione Toscana - IGM_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k63",
+      "title": "OFC 1963",
+      "year": "1963",
+      "attribution": "OFC63 Regione Toscana - RT-IGM",
+      "bbox": [
+        10.486364,
+        43.723921,
+        11.854939,
+        44.267536
+      ]
+    },
+    {
+      "id": "rt_ofc.10k65",
+      "title": "OFC 1965",
+      "year": "1965",
+      "attribution": "OFC65 Regione Toscana - IGM_RT",
+      "bbox": [
+        10.068851,
+        43.322957,
+        11.852514,
+        44.099937
+      ]
+    },
+    {
+      "id": "rt_ofc.10k68",
+      "title": "OFC 1968",
+      "year": "1968",
+      "attribution": "OFC68 Regione Toscana - IGM_RT",
+      "bbox": [
+        10.826598,
+        42.190705,
+        11.505085,
+        42.509861
+      ]
+    },
+    {
+      "id": "rt_ofc.10k75",
+      "title": "OFC 1975-76",
+      "year": "1975-76",
+      "attribution": null,
+      "bbox": [
+        9.642635,
+        42.207734,
+        12.463312,
+        44.501464
+      ]
+    },
+    {
+      "id": "rt_ofc.10k78",
+      "title": "OFC 1978",
+      "year": "1978",
+      "attribution": null,
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k88",
+      "title": "OFC 1988",
+      "year": "1988",
+      "attribution": null,
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k96",
+      "title": "OFC 1996",
+      "year": "1996",
+      "attribution": "OFC96 AGEA_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k99",
+      "title": "OFC 1999",
+      "year": "1999",
+      "attribution": "OFC99 AGEA_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k00",
+      "title": "OFC 2000",
+      "year": "2000",
+      "attribution": "OFC00 AGEA_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k01",
+      "title": "OFC 2001",
+      "year": "2001",
+      "attribution": "OFC01 AGEA_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k02",
+      "title": "OFC 2002",
+      "year": "2002",
+      "attribution": "OFC02 AGEA_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k03",
+      "title": "OFC 2003",
+      "year": "2003",
+      "attribution": "OFC03 AGEA_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k0304",
+      "title": "OFC 2003-2004 col",
+      "year": "2003-2004",
+      "attribution": null,
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k04",
+      "title": "OFC 2004",
+      "year": "2004",
+      "attribution": "OFC04 AGEA_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k05",
+      "title": "OFC 2005",
+      "year": "2005",
+      "attribution": "OFC05 AGEA_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k06",
+      "title": "OFC 2006",
+      "year": "2006",
+      "attribution": "OFC06 AGEA_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.2k06",
+      "title": "OFC 2006 2k col - 24bit colore",
+      "year": "2006",
+      "attribution": null,
+      "bbox": [
+        11.290563,
+        43.931646,
+        11.396261,
+        44.011478
+      ]
+    },
+    {
+      "id": "rt_ofc.10k07",
+      "title": "OFC 2007 col",
+      "year": "2007",
+      "attribution": "OFC07 BLOM_CGR_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k08",
+      "title": "OFC 2008 col",
+      "year": "2008",
+      "attribution": "OFC08 AGEA_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k09",
+      "title": "OFC 2009 col",
+      "year": "2009",
+      "attribution": "OFC09 AGEA_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.2k09",
+      "title": "OFC 2009 2k col",
+      "year": "2009",
+      "attribution": null,
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k10",
+      "title": "OFC 2010 col",
+      "year": "2010",
+      "attribution": "OFC10 AGEA_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.10k10.grey.rt",
+      "title": "OFC 2010 enhanced grey",
+      "year": "2010",
+      "attribution": "OFC10 AGEA_RT",
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.2k10",
+      "title": "OFC 2010 2k col",
+      "year": "2010",
+      "attribution": null,
+      "bbox": [
+        9.549743,
+        42.161724,
+        12.474699,
+        44.503397
+      ]
+    },
+    {
+      "id": "rt_ofc.2k11",
+      "title": "OFC 2011 2k",
+      "year": "2011",
+      "attribution": null,
+      "bbox": [
+        10.136986,
+        42.900027,
+        12.165651,
+        44.275988
+      ]
+    },
+    {
+      "id": "rt_ofc.2k11.aulla",
+      "title": "OFC 2011 2k Aulla col",
+      "year": "2011",
+      "attribution": "OFC11 BLOM_CGR_RT (Zona di Aulla)",
+      "bbox": [
+        9.86013,
+        44.157284,
+        10.063247,
+        44.299777
+      ]
+    },
+    {
+      "id": "rt_ofc.2k11.fipo",
+      "title": "OFC 2011 2k - Fi Po",
+      "year": "2011",
+      "attribution": null,
+      "bbox": [
+        10.945436,
+        43.694662,
+        11.413608,
+        43.984469
+      ]
+    },
+    {
+      "id": "rt_ofc.2k12.24bit",
+      "title": "OFC 2012 2k - 24 bit colore",
+      "year": "2012",
+      "attribution": null,
+      "bbox": [
+        9.821179,
+        44.224972,
+        9.964433,
+        44.397193
+      ]
+    },
+    {
+      "id": "rt_ofc.2k12.32bit",
+      "title": "OFC 2012 2k - 32 bit colore",
+      "year": "2012",
+      "attribution": null,
+      "bbox": [
+        10.094523,
+        43.861936,
+        10.457294,
+        44.028331
+      ]
+    },
+    {
+      "id": "rt_ofc.5k12",
+      "title": "OFC 2012 5k Provincia di Grosseto",
+      "year": "2012",
+      "attribution": null,
+      "bbox": [
+        10.649206,
+        42.33372,
+        11.858081,
+        43.206027
+      ]
+    },
+    {
+      "id": "rt_ofc.10k13",
+      "title": "OFC 2013 col",
+      "year": "2013",
+      "attribution": "OFC13 AGEA_RT",
+      "bbox": [
+        9.639724,
+        42.167615,
+        12.464471,
+        44.504041
+      ]
+    },
+    {
+      "id": "rt_ofc.10k13.grey.rt",
+      "title": "OFC 2013 enhanced grey",
+      "year": "2013",
+      "attribution": "OFC13 AGEA_RT",
+      "bbox": [
+        9.639724,
+        42.167615,
+        12.464471,
+        44.504041
+      ]
+    },
+    {
+      "id": "rt_ofc.2k13.32bit",
+      "title": "OFC 2013 2k - 32 bit colore",
+      "year": "2013",
+      "attribution": null,
+      "bbox": [
+        9.773966,
+        42.208966,
+        12.141166,
+        44.171263
+      ]
+    },
+    {
+      "id": "rt_ofc.2k15.32bit",
+      "title": "OFC 2015 2k - 32 bit colore",
+      "year": "2015",
+      "attribution": null,
+      "bbox": [
+        11.444477,
+        42.764443,
+        12.361337,
+        43.822963
+      ]
+    },
+    {
+      "id": "rt_ofc.2k16.32bit",
+      "title": "OFC 2016 2k - 32 bit colore",
+      "year": "2016",
+      "attribution": null,
+      "bbox": [
+        11.239813,
+        42.519021,
+        11.797808,
+        42.812106
+      ]
+    },
+    {
+      "id": "rt_ofc.2k17.32bit",
+      "title": "OFC 2017 2k - 32 bit colore",
+      "year": "2017",
+      "attribution": null,
+      "bbox": [
+        10.036819,
+        42.829022,
+        11.970047,
+        44.36362
+      ]
+    },
+    {
+      "id": "rt_ofc.2k17_apuane.32bit",
+      "title": "OFC 2017 2k Apuane - 32 bit colore",
+      "year": "2017",
+      "attribution": null,
+      "bbox": [
+        10.076561,
+        43.971407,
+        10.340709,
+        44.168948
+      ]
+    }
+  ]
+}
