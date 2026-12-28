@@ -1,0 +1,120 @@
+/* Undo the text rendering changes from Vuetify's reset */
+html {
+  -webkit-font-smoothing: auto;
+  -moz-osx-font-smoothing: auto;
+  text-rendering: auto;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+#map {
+  position: fixed;
+  inset: 0;
+  background: #cfd8dc;
+}
+
+#top-left {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 10;
+  width: min(24rem, calc(100% - 2rem));
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+#top-left .field {
+  width: 100%;
+}
+
+#info {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 10;
+}
+
+#tools {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: flex-end;
+}
+
+#tool-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+}
+
+#tool-group button {
+  margin: 0;
+  border-radius: 0 !important;
+}
+
+#tool-group button:first-child {
+  border-radius: 15px 15px 0 0 !important;
+}
+
+#tool-group button:last-child {
+  border-radius: 0 0 15px 15px !important;
+}
+
+/* Split divider */
+#divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 4px;
+  z-index: 5;
+  background: rgb(var(--v-theme-surface));
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: none;
+}
+
+#divider.vertical {
+  inset: 0 auto 0 calc(var(--ratio, 0.5) * 100%);
+  width: 2px;
+  height: auto;
+  overflow: visible;
+  transform: translateX(-50%);
+  cursor: ew-resize;
+}
+
+#divider.horizontal {
+  inset: calc(var(--ratio, 0.5) * 100%) 0 auto 0;
+  bottom: auto;
+  width: auto;
+  height: 2px;
+  overflow: visible;
+  transform: translateY(-50%);
+  cursor: ns-resize;
+}
+
+#divider :is(button, .v-btn) {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: none; /* Vuetify's max-width: 100% would resolve to the 2px divider */
+  z-index: 6;
+}
+
+.rotate {
+  rotate: 90deg;
+}
