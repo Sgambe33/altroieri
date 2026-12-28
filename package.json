@@ -5,18 +5,33 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host",
-    "build": "vite build",
-    "preview": "vite preview"
+    "build": "vue-tsc --build && vite build",
+    "preview": "vite preview",
+    "type-check": "vue-tsc --build"
   },
   "devDependencies": {
-    "vite": "^8.4.5"
+    "@types/node": "^22.20.8",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vue/tsconfig": "^0.9.1",
+    "material-design-icons-iconfont": "^6.7.0",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.5",
+    "vite-plugin-vuetify": "^2.1.3",
+    "vue-tsc": "^3.4.5"
   },
   "dependencies": {
     "@material/web": "^2.5.0",
+    "@mdi/js": "^7.4.47",
     "beercss": "^5.0.3",
     "material-dynamic-colors": "^1.2.0",
     "ol": "^10.11.0",
     "ol-mapbox-style": "^13.11.0",
-    "proj4": "^2.23.0"
+    "proj4": "^2.23.0",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7",
+    "vuetify": "^4.4.2"
+  },
+  "engines": {
+    "node": ">=22.12.0"
   }
 }
