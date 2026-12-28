@@ -20,13 +20,8 @@
     "vue-tsc": "^3.4.5"
   },
   "dependencies": {
-    "@material/web": "^2.5.0",
-    "@mdi/js": "^7.4.47",
-    "beercss": "^5.0.3",
-    "material-dynamic-colors": "^1.2.0",
     "ol": "^10.11.0",
     "ol-mapbox-style": "^13.11.0",
-    "proj4": "^2.23.0",
     "vue": "^3.5.48",
     "vue-router": "^5.7.7",
     "vuetify": "^4.4.2"
