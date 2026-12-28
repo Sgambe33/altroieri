@@ -1,13 +1,12 @@
 <script setup lang="ts">
 import { useMap } from '@/map/useMap';
-import LayerPickerButton from './LayerPickerButton.vue';
 import MapView from './MapView.vue';
 import { useRouter } from 'vue-router'
 import { computed } from 'vue';
 import LayerPickerDialog from './LayerPickerDialog.vue';
 
 const router = useRouter()
-const { ratio, isDividerVertical, setRatioFromPointer, toggleOverlay, swapLayers, flipDivider, moveToUserPosition, isOverlayVisible } = useMap();
+const { ratio, isDividerVertical, setRatioFromPointer, toggleOverlay, swapLayers, flipDivider, moveToUserPosition, isOverlayVisible, activeLayerA,activeLayerB } = useMap();
 
 
 function startDrag(e: PointerEvent) {
@@ -44,7 +43,6 @@ const overlayIcon = computed(() =>
     <div id="top-left">
         <v-text-field bg-color="black" class="rounded-lg" prepend-inner-icon="search" append-inner-icon="menu"
             variant="outlined" style="width: 100%;"></v-text-field>
-        <LayerPickerButton></LayerPickerButton>
         <LayerPickerDialog></LayerPickerDialog>
 
         <!-- <div class="field prefix suffix round large surface">
@@ -62,7 +60,10 @@ const overlayIcon = computed(() =>
 
     <!-- bottom left: current layers -->
     <v-btn id="info" bg-color="black" rounded="lg" prepend-icon="splitscreen" variant="flat" color="black">
-        <p>Sinistra: 1999 <br>Destra: 2004</p>
+        <p>
+            {{ isDividerVertical ? 'Sinistra' : 'Sopra' }}: {{ activeLayerA?.year ?? '—' }}<br>
+            {{ isDividerVertical ? 'Destra' : 'Sotto' }}: {{ activeLayerB?.year ?? '—' }}
+        </p>
     </v-btn>
 
 

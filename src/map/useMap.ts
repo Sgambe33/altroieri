@@ -34,12 +34,17 @@ export interface Service {
     layers: Layer[];
 }
 
+type ActiveLayer = Pick<Layer, 'id' | 'title' | 'year'>
+
 const mapInstance = shallowRef<Map | null>(null)
 const markersSource = new VectorSource()
 const selectedFeatureId = ref<string | null>(null)
 const ratio = ref(0.5)
 const isDividerVertical = ref(true)
 const overlayVisible = ref(true)
+
+const activeLayerA = shallowRef<ActiveLayer | null>(null)
+const activeLayerB = shallowRef<ActiveLayer | null>(null)
 
 let layerA: ImageLayer<ImageWMS> | null = null
 let layerB: ImageLayer<ImageWMS> | null = null
@@ -180,9 +185,18 @@ export function useMap() {
 
     function swapLayers() {
         if (!layerA || !layerB) return
+
         const source = layerA.getSource()
         layerA.setSource(layerB.getSource())
         layerB.setSource(source)
+
+        const extent = layerA.getExtent()
+        layerA.setExtent(layerB.getExtent())
+        layerB.setExtent(extent)
+
+        const active = activeLayerA.value
+        activeLayerA.value = activeLayerB.value
+        activeLayerB.value = active
     }
 
     function flipDivider() {
@@ -239,19 +253,24 @@ export function useMap() {
             LAYERS: layer.id,
             VERSION: service.version || '1.3.0',
             FORMAT: service.format || 'image/png',
+            // MAP_RESOLUTION: 10, useful for apuane
         });
     }
 
     function setMapA(service: Service, layer: Layer) {
         applyLayerToMap(layerA, service, layer);
+        activeLayerA.value = layer;
     }
 
     function setMapB(service: Service, layer: Layer) {
         applyLayerToMap(layerB, service, layer);
+        activeLayerB.value = layer;
     }
 
     return {
         mapInstance,
+        activeLayerA,
+        activeLayerB,
         selectedFeatureId,
         ratio,
         isDividerVertical,

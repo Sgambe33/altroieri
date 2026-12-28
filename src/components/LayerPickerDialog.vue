@@ -1,14 +1,19 @@
 <script setup lang="ts">
-import { ref } from 'vue';
+import { computed, ref } from 'vue';
 import { type Service, type Layer, useMap } from '@/map/useMap';
 
-const active = ref('1953');
-const selectedLayer = ref('2000');
 const selectedRegion = ref<string | null>('Toscana');
 const scope = ref<'country' | 'region'>('region');
 const mapSlot = ref<'map_a' | 'map_b'>('map_a');
 
-const { setMapA, setMapB } = useMap();
+const { setMapA, setMapB, activeLayerA, activeLayerB } = useMap();
+
+const selectedLayerId = computed<string | undefined>({
+    get: () => (mapSlot.value === 'map_a' ? activeLayerA.value : activeLayerB.value)?.id,
+    set: (id) => {
+        if (id) setActiveLayer(id);
+    },
+});
 
 const countries = ['Italia'];
 const regions = [
@@ -46,9 +51,6 @@ fetch('/services.json')
     })
     .then((res) => {
         services.value = res;
-        if (res.layers.length > 0 && !res.layers.some((l) => l.year === active.value)) {
-            active.value = res.layers[0].year;
-        }
     })
     .catch((err: unknown) => {
         loadError.value = err instanceof Error ? err.message : 'Failed to load services';
@@ -149,20 +151,20 @@ function setActiveLayer(layerId: string) {
                         {{ loadError }}
                     </v-alert>
 
-                    <v-chip-group v-model="active" filter mandatory variant="outlined" class="px-4">
-                        <v-chip v-for="layer in services?.layers ?? []" :key="layer.id" :value="layer.year">
+                    <v-chip-group v-model="selectedLayerId" filter variant="outlined" class="px-4">
+                        <v-chip v-for="layer in services?.layers ?? []" :key="layer.id" :value="layer.id">
                             {{ layer.year }}
                         </v-chip>
                     </v-chip-group>
 
                     <v-container fluid>
-                        <v-radio-group v-model="active" hide-details>
+                        <v-radio-group v-model="selectedLayerId" hide-details>
                             <v-row>
                                 <v-col v-for="layer in services?.layers ?? []" :key="layer.id" cols="12" md="6">
-                                    <v-card rounded="xl" :variant="selectedLayer === layer.id ? 'tonal' : 'elevated'"
-                                        class="cursor-pointer pa-3" @click="setActiveLayer(layer.id)">
+                                    <v-card rounded="xl" :variant="selectedLayerId === layer.id ? 'tonal' : 'elevated'"
+                                        class="cursor-pointer pa-3" @click="selectedLayerId = layer.id">
                                         <div class="d-flex align-center ga-3">
-                                            <v-radio class="flex-grow-0 flex-shrink-0" :value="layer.year"
+                                            <v-radio class="flex-grow-0 flex-shrink-0" :value="layer.id"
                                                 density="compact" @click.stop />
                                             <v-img :src="getLayerThumbnail(services, layer)" :width="120"
                                                 :max-width="120" class="flex-shrink-0 rounded" cover />
