@@ -1,0 +1,1090 @@
+{
+    "id": "IT-21",
+    "name": "Piemonte",
+    "bbox": [
+        6.62,
+        44.06,
+        9.21,
+        46.46
+    ],
+    "services": {
+        "geomap": {
+            "provider": "Piemonte",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://geomap.reteunitaria.piemonte.it/mapproxy/service",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "mp-regp-agea-2015": {
+            "provider": "Piemonte",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://opengis.csi.it/mp/regp_agea_2015",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "mp-regp-agea-2024": {
+            "provider": "Piemonte",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://opengis.csi.it/mp/regp_agea_2024",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "geomap-wmts": {
+            "provider": "Piemonte",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://geomap.reteunitaria.piemonte.it/mapproxy/service",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "mp-regp-agea-2015-wmts": {
+            "provider": "Piemonte",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://opengis.csi.it/mp/regp_agea_2015",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "mp-regp-agea-2024-wmts": {
+            "provider": "Piemonte",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://opengis.csi.it/mp/regp_agea_2024",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-pi-coto-ortofoto-1979",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_1979",
+            "title": "Ortofoto 1979 Comune di Torino",
+            "year": 1979,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-1979-wmts",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_1979_wmts",
+            "title": "Ortofoto 1979 Comune di Torino - WMTS",
+            "year": 1979,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-1979-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "coto_ortofoto_1979_wmts",
+            "title": "Ortofoto 1979 Comune di Torino - WMTS",
+            "year": 1979,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-regp-ortofoto-1980-90",
+            "serviceId": "geomap",
+            "layerName": "regp_ortofoto_1980_90",
+            "title": "Ortofoto 1980-90 Regione Piemonte",
+            "year": 1980,
+            "endYear": 1990,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-regp-ortofoto-1980-90-wmts",
+            "serviceId": "geomap",
+            "layerName": "regp_ortofoto_1980_90_wmts",
+            "title": "Ortofoto 1980-90 Regione Piemonte - WMTS",
+            "year": 1980,
+            "endYear": 1990,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-regp-ortofoto-1980-90-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "regp_ortofoto_1980_90_wmts",
+            "title": "Ortofoto 1980-90 Regione Piemonte - WMTS",
+            "year": 1980,
+            "endYear": 1990,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-1990",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_1990",
+            "title": "Ortofoto 1990 Comune di Torino",
+            "year": 1990,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-1990-wmts",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_1990_wmts",
+            "title": "Ortofoto 1990 Comune di Torino - WMTS",
+            "year": 1990,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-1990-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "coto_ortofoto_1990_wmts",
+            "title": "Ortofoto 1990 Comune di Torino - WMTS",
+            "year": 1990,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-pvto-ortofoto-2006",
+            "serviceId": "geomap",
+            "layerName": "pvto_ortofoto_2006",
+            "title": "Ortofoto 2006 Provincia di Torino",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-pvto-ortofoto-2006-wmts",
+            "serviceId": "geomap",
+            "layerName": "pvto_ortofoto_2006_wmts",
+            "title": "Ortofoto 2006 Provincia di Torino - WMTS",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-pvto-ortofoto-2006-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "pvto_ortofoto_2006_wmts",
+            "title": "Ortofoto 2006 Provincia di Torino - WMTS",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2010",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_2010",
+            "title": "Ortofoto 2010 Comune di Torino",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2010-wmts",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_2010_wmts",
+            "title": "Ortofoto 2010 Comune di Torino - WMTS",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2010-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "coto_ortofoto_2010_wmts",
+            "title": "Ortofoto 2010 Comune di Torino - WMTS",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-rp-ortofoto-2010",
+            "serviceId": "geomap",
+            "layerName": "rp_ortofoto_2010",
+            "title": "Ortofoto 2010 Regione Piemonte",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-rp-ortofoto-2010-wmts",
+            "serviceId": "geomap",
+            "layerName": "rp_ortofoto_2010_wmts",
+            "title": "Ortofoto 2010 Regione Piemonte - WMTS",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-rp-ortofoto-2010-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "rp_ortofoto_2010_wmts",
+            "title": "Ortofoto 2010 Regione Piemonte - WMTS",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-pvto-ortofotocgr-2010",
+            "serviceId": "geomap",
+            "layerName": "pvto_ortofotocgr_2010",
+            "title": "Ortofoto CGR/Blom 2010 Provincia di Torino",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-pvto-ortofotocgr-2010-wmts",
+            "serviceId": "geomap",
+            "layerName": "pvto_ortofotocgr_2010_wmts",
+            "title": "Ortofoto CGR/Blom 2010 Provincia di Torino - WMTS",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-pvto-ortofotocgr-2010-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "pvto_ortofotocgr_2010_wmts",
+            "title": "Ortofoto CGR/Blom 2010 Provincia di Torino - WMTS",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-regp-ortofoto-ice-nir-2010",
+            "serviceId": "geomap",
+            "layerName": "regp_ortofoto_ice_nir_2010",
+            "title": "Ripresa Aerea ICE NIR 2010 - Infrarosso",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-regp-ortofoto-ice-nir-2010-wmts",
+            "serviceId": "geomap",
+            "layerName": "regp_ortofoto_ice_nir_2010_wmts",
+            "title": "Ripresa Aerea ICE NIR 2010 - Infrarosso - WMTS",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-regp-ortofoto-ice-nir-2010-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "regp_ortofoto_ice_nir_2010_wmts",
+            "title": "Ripresa Aerea ICE NIR 2010 - Infrarosso - WMTS",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2013",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_2013",
+            "title": "Ortofoto 2013 Comune di Torino",
+            "year": 2013,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2013-wmts",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_2013_wmts",
+            "title": "Ortofoto 2013 Comune di Torino - WMTS",
+            "year": 2013,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2013-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "coto_ortofoto_2013_wmts",
+            "title": "Ortofoto 2013 Comune di Torino - WMTS",
+            "year": 2013,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-regp-agea-2015",
+            "serviceId": "mp-regp-agea-2015",
+            "layerName": "regp_agea_2015",
+            "title": "Ortofoto AGEA 2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-regp-agea-2015-wmts",
+            "serviceId": "mp-regp-agea-2015-wmts",
+            "layerName": "regp_agea_2015",
+            "title": "Ortofoto AGEA 2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2016",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_2016",
+            "title": "Ortofoto 2016 Comune di Torino",
+            "year": 2016,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2016-wmts",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_2016_wmts",
+            "title": "Ortofoto 2016 Comune di Torino - WMTS",
+            "year": 2016,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2016-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "coto_ortofoto_2016_wmts",
+            "title": "Ortofoto 2016 Comune di Torino - WMTS",
+            "year": 2016,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-regp-alluvione-2016",
+            "serviceId": "geomap",
+            "layerName": "regp_alluvione_2016",
+            "title": "Ortofoto Alluvione 2016 Regione Piemonte",
+            "year": 2016,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-regp-alluvione-2016-wmts",
+            "serviceId": "geomap",
+            "layerName": "regp_alluvione_2016_wmts",
+            "title": "Ortofoto Alluvione 2016 Regione Piemonte - WMTS",
+            "year": 2016,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-regp-alluvione-2016-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "regp_alluvione_2016_wmts",
+            "title": "Ortofoto Alluvione 2016 Regione Piemonte - WMTS",
+            "year": 2016,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2018",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_2018",
+            "title": "Ortofoto 2018 Comune di Torino",
+            "year": 2018,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2018-wmts",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_2018_wmts",
+            "title": "Ortofoto 2018 Comune di Torino - WMTS",
+            "year": 2018,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2018-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "coto_ortofoto_2018_wmts",
+            "title": "Ortofoto 2018 Comune di Torino - WMTS",
+            "year": 2018,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-ir-2018",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_ir_2018",
+            "title": "Ortofoto a infrarossi 2018 Comune di Torino",
+            "year": 2018,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-ir-2018-wmts",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_ir_2018_wmts",
+            "title": "Ortofoto a infrarossi 2018 Comune di Torino - WMTS",
+            "year": 2018,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-ir-2018-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "coto_ortofoto_ir_2018_wmts",
+            "title": "Ortofoto a infrarossi 2018 Comune di Torino - WMTS",
+            "year": 2018,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2023",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_2023",
+            "title": "Ortofoto 2023 Comune di Torino",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2023-wmts",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_2023_wmts",
+            "title": "Ortofoto 2023 Comune di Torino - WMTS",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-2023-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "coto_ortofoto_2023_wmts",
+            "title": "Ortofoto 2023 Comune di Torino - WMTS",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-ir-2023",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_ir_2023",
+            "title": "Ortofoto a infrarossi 2023 Comune di Torino",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-ir-2023-wmts",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_ir_2023_wmts",
+            "title": "Ortofoto a infrarossi 2023 Comune di Torino - WMTS",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-ir-2023-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "coto_ortofoto_ir_2023_wmts",
+            "title": "Ortofoto a infrarossi 2023 Comune di Torino - WMTS",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-regp-agea-2024",
+            "serviceId": "mp-regp-agea-2024",
+            "layerName": "regp_agea_2024",
+            "title": "Ortofoto AGEA 2024",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-regp-agea-2024-wmts",
+            "serviceId": "mp-regp-agea-2024-wmts",
+            "layerName": "regp_agea_2024",
+            "title": "Ortofoto AGEA 2024",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-pvto-ortofotocgr-1999",
+            "serviceId": "geomap",
+            "layerName": "pvto_ortofotocgr_1999",
+            "title": "Ortofoto CGR IT2000 Provincia di Torino",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-pvto-ortofotocgr-1999-wmts",
+            "serviceId": "geomap",
+            "layerName": "pvto_ortofotocgr_1999_wmts",
+            "title": "Ortofoto CGR IT2000 Provincia di Torino - WMTS",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-pvto-ortofotocgr-1999-wmts-2",
+            "serviceId": "geomap-wmts",
+            "layerName": "pvto_ortofotocgr_1999_wmts",
+            "title": "Ortofoto CGR IT2000 Provincia di Torino - WMTS",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 301172033.285,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pi-coto-ortofoto-geoportale",
+            "serviceId": "geomap",
+            "layerName": "coto_ortofoto_geoportale",
+            "title": "Ortofoto Comune di Torino + Provincia di Torino",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.62,
+                44.06,
+                9.21,
+                46.46
+            ],
+            "attribution": null
+        }
+    ]
+}

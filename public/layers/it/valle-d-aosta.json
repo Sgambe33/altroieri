@@ -1,0 +1,132 @@
+{
+    "id": "IT-23",
+    "name": "Valle d’Aosta",
+    "bbox": [
+        6.8,
+        45.46,
+        7.94,
+        45.99
+    ],
+    "services": {
+        "public-qdu": {
+            "provider": "Valle d’Aosta",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizisct.regione.vda.it/ows/public/QDU",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "public-wms-ortofoto2024": {
+            "provider": "Valle d’Aosta",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizisct.regione.vda.it/ows/public/WMS_Ortofoto2024",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-vd-ortofoto-2012-2024",
+            "serviceId": "public-qdu",
+            "layerName": "Ortofoto 2012/2024",
+            "title": "Ortofoto 2012/2024",
+            "year": 2012,
+            "endYear": 2024,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.8,
+                45.46,
+                7.94,
+                45.99
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-vd-wms-ortofoto2024",
+            "serviceId": "public-wms-ortofoto2024",
+            "layerName": "WMS_Ortofoto2024",
+            "title": "Carte di base: Ortofoto 2024",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.8,
+                45.46,
+                7.94,
+                45.99
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-vd-ortofoto-2024",
+            "serviceId": "public-wms-ortofoto2024",
+            "layerName": "Ortofoto_2024",
+            "title": "Ortofoto 2024",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.8,
+                45.46,
+                7.94,
+                45.99
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-vd-piano-di-volo-ortofoto-2024",
+            "serviceId": "public-qdu",
+            "layerName": "Piano di volo ortofoto 2024",
+            "title": "Piano di volo ortofoto 2024",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.8,
+                45.46,
+                7.94,
+                45.99
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-vd-ortofoto",
+            "serviceId": "public-qdu",
+            "layerName": "Ortofoto",
+            "title": "Ortofoto",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                6.8,
+                45.46,
+                7.94,
+                45.99
+            ],
+            "attribution": null
+        }
+    ]
+}

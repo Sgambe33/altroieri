@@ -1,0 +1,32 @@
+{
+  "countries": [
+    {
+      "id": "IT",
+      "name": "Italia",
+      "source": null,
+      "regions": [
+        {
+          "id": "IT-52",
+          "name": "Toscana",
+          "source": "/layers/it/toscana.json"
+        },
+        {
+          "id": "IT-45",
+          "name": "Emilia-Romagna",
+          "source": "/layers/it/emilia-romagna.json"
+        },
+        {
+          "id": "IT-34",
+          "name": "Veneto",
+          "source": null
+        }
+      ]
+    },
+    {
+      "id": "FR",
+      "name": "Francia",
+      "source": null,
+      "regions": []
+    }
+  ]
+}

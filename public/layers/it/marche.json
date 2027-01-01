@@ -1,0 +1,125 @@
+{
+    "id": "IT-57",
+    "name": "Marche",
+    "bbox": [
+        12.19,
+        42.68,
+        13.92,
+        43.98
+    ],
+    "services": {
+        "agea2019": {
+            "provider": "Marche",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wmscartografia.regione.marche.it/geoserver/AGEA2019/wms",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "agea2022": {
+            "provider": "Marche",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wmscartografia.regione.marche.it/geoserver/AGEA2022/wms",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto": {
+            "provider": "Marche",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wmscartografia.regione.marche.it/geoserver/Ortofoto/wms",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-ma-ortofoto78",
+            "serviceId": "ortofoto",
+            "layerName": "Ortofoto78",
+            "title": "Ortofoto B/N MARCHE 1977/78/79",
+            "year": 1977,
+            "endYear": 1978,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": false,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                12.19,
+                42.68,
+                13.92,
+                43.98
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ma-ortofoto88",
+            "serviceId": "ortofoto",
+            "layerName": "Ortofoto88",
+            "title": "Ortofoto B/N ITALIA 1988/89",
+            "year": 1988,
+            "endYear": 1989,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": false,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                12.19,
+                42.68,
+                13.92,
+                43.98
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ma-marche",
+            "serviceId": "agea2019",
+            "layerName": "Marche",
+            "title": "Ortofoto RGB AGEA 2019",
+            "year": 2019,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                12.19,
+                42.68,
+                13.92,
+                43.98
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ma-marche-2",
+            "serviceId": "agea2022",
+            "layerName": "Marche",
+            "title": "Ortofoto RGB AGEA 2022",
+            "year": 2022,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                12.19,
+                42.68,
+                13.92,
+                43.98
+            ],
+            "attribution": null
+        }
+    ]
+}

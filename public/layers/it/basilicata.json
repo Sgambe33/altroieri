@@ -1,0 +1,44 @@
+{
+    "id": "IT-77",
+    "name": "Basilicata",
+    "bbox": [
+        15.33,
+        39.89,
+        16.87,
+        41.14
+    ],
+    "services": {
+        "maps-orto2013-oi-orthoimagecoverage": {
+            "provider": "Basilicata",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://rsdi.regione.basilicata.it/rbgeoserver2016/maps_orto2013/OI.OrthoimageCoverage/wms",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-ba-oi-orthoimagecoverage",
+            "serviceId": "maps-orto2013-oi-orthoimagecoverage",
+            "layerName": "OI.OrthoimageCoverage",
+            "title": "ortofoto_2013_20cm",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                15.33,
+                39.89,
+                16.87,
+                41.14
+            ],
+            "attribution": null
+        }
+    ]
+}

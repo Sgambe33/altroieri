@@ -1,0 +1,695 @@
+{
+    "id": "IT",
+    "name": "Italia",
+    "bbox": [
+        6.62,
+        35.49,
+        18.52,
+        47.09
+    ],
+    "services": {
+        "ortofoto-bn-88": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_bn_88.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-bn-94": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_bn_94.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-colore-00": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_colore_00.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-colore-06": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_colore_06.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-colore-08": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_colore_08.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-colore-12": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_colore_12.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-colore-capoluoghi": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_colore_capoluoghi.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-colore-alluvione-liguria": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_colore_alluvione_liguria.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-colore-alluvione-messina": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_colore_alluvione_messina.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-colore-alluvione-piemonte": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_colore_alluvione_piemonte.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-colore-alluvione-sardegna": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_colore_alluvione_sardegna.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-colore-aree-pst": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_colore_aree_PST.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-colore-provincia-como": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_colore_provincia_como.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-colore-sisma-aquila": {
+            "provider": "wms.pcn.minambiente.it",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://wms.pcn.minambiente.it/ogc?map=%2Fms_ogc%2FWMS_v1.3%2Fraster%2Fortofoto_colore_sisma_aquila.map",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "agea-ortofoto-agea-2022-wmts": {
+            "provider": "geoportale.agea.gov.it",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://geoportale.agea.gov.it/image/rest/services/AgEA/Ortofoto_AgEA_2022/ImageServer/WMTS/1.0.0/WMTSCapabilities.xml",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "agea-ortofoto-agea-2023-wmts": {
+            "provider": "geoportale.agea.gov.it",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://geoportale.agea.gov.it/image/rest/services/AgEA/Ortofoto_AgEA_2023/ImageServer/WMTS/1.0.0/WMTSCapabilities.xml",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "agea-ortofoto-agea-2024-wmts": {
+            "provider": "geoportale.agea.gov.it",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://geoportale.agea.gov.it/image/rest/services/AgEA/Ortofoto_AgEA_2024/ImageServer/WMTS/1.0.0/WMTSCapabilities.xml",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-it-oi-ortoimmagini-1988-32",
+            "serviceId": "ortofoto-bn-88",
+            "layerName": "OI.ORTOIMMAGINI.1988.32",
+            "title": "Copertura regioni zona WGS84-UTM32",
+            "year": 1988,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmagini-1988-33",
+            "serviceId": "ortofoto-bn-88",
+            "layerName": "OI.ORTOIMMAGINI.1988.33",
+            "title": "Copertura regioni zona WGS84-UTM33",
+            "year": 1988,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmagini-1994-32",
+            "serviceId": "ortofoto-bn-94",
+            "layerName": "OI.ORTOIMMAGINI.1994.32",
+            "title": "Copertura regioni zona WGS84-UTM32",
+            "year": 1994,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmagini-1994-33",
+            "serviceId": "ortofoto-bn-94",
+            "layerName": "OI.ORTOIMMAGINI.1994.33",
+            "title": "Copertura regioni zona WGS84-UTM33",
+            "year": 1994,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmagini-2000-32",
+            "serviceId": "ortofoto-colore-00",
+            "layerName": "OI.ORTOIMMAGINI.2000.32",
+            "title": "Copertura regioni zona WGS84-UTM32",
+            "year": 2000,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmagini-2000-33",
+            "serviceId": "ortofoto-colore-00",
+            "layerName": "OI.ORTOIMMAGINI.2000.33",
+            "title": "Copertura regioni zona WGS84-UTM33",
+            "year": 2000,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmagini-2006-32",
+            "serviceId": "ortofoto-colore-06",
+            "layerName": "OI.ORTOIMMAGINI.2006.32",
+            "title": "Copertura regioni zona WGS84 - UTM32",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": 500000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmagini-2006-33",
+            "serviceId": "ortofoto-colore-06",
+            "layerName": "OI.ORTOIMMAGINI.2006.33",
+            "title": "Copertura regioni zona WGS84 - UTM33",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": 500000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmaginicolore-aree-pst-valmarecchia",
+            "serviceId": "ortofoto-colore-aree-pst",
+            "layerName": "OI.ORTOIMMAGINICOLORE.AREE.PST.VALMARECCHIA",
+            "title": "Ortofoto multi-spettrali relative all'area della Val Marecchia (Luglio 2007)",
+            "year": 2007,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmagini-2008-33",
+            "serviceId": "ortofoto-colore-08",
+            "layerName": "OI.ORTOIMMAGINI.2008.33",
+            "title": "Ortofoto",
+            "year": 2008,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmaginicolore-aree-pst-castelpagano",
+            "serviceId": "ortofoto-colore-aree-pst",
+            "layerName": "OI.ORTOIMMAGINICOLORE.AREE.PST.CASTELPAGANO",
+            "title": "Ortofoto multi-spettrali relative all'area di Castelpagano - Benevento (anno 2008)",
+            "year": 2008,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmaginicolore-alluvione-liguria-calice",
+            "serviceId": "ortofoto-colore-alluvione-liguria",
+            "layerName": "OI.ORTOIMMAGINICOLORE.ALLUVIONE.LIGURIA.CALICE",
+            "title": "Ortofoto a colori alluvione Comune di Calice a Cornoviglio (La Spezia) - 2011",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": true,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmaginicolore-alluvione-liguria-roccchetta",
+            "serviceId": "ortofoto-colore-alluvione-liguria",
+            "layerName": "OI.ORTOIMMAGINICOLORE.ALLUVIONE.LIGURIA.ROCCCHETTA",
+            "title": "Ortofoto a colori alluvione Comune di Rocchetta di Vara (La Spezia) - 2011",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": true,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmaginicolore-alluvione-liguria-ver-mont",
+            "serviceId": "ortofoto-colore-alluvione-liguria",
+            "layerName": "OI.ORTOIMMAGINICOLORE.ALLUVIONE.LIGURIA.VER_MONT",
+            "title": "Ortofoto a colori alluvione Comuni di Vernazza e Monterosso al Mare (La Spezia) - 2011",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": true,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmagini-2012-32",
+            "serviceId": "ortofoto-colore-12",
+            "layerName": "OI.ORTOIMMAGINI.2012.32",
+            "title": "Copertura regioni zona WGS84 - UTM32",
+            "year": 2012,
+            "scale": null,
+            "maxScaleDenominator": 500000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmagini-2012-33",
+            "serviceId": "ortofoto-colore-12",
+            "layerName": "OI.ORTOIMMAGINI.2012.33",
+            "title": "Copertura regioni zona WGS84 - UTM33",
+            "year": 2012,
+            "scale": null,
+            "maxScaleDenominator": 500000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-agea-ortofoto-agea-2022-wmts",
+            "serviceId": "agea-ortofoto-agea-2022-wmts",
+            "layerName": "AgEA_Ortofoto_AgEA_2022",
+            "title": "AgEA_Ortofoto_AgEA_2022",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287178,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-agea-ortofoto-agea-2023-wmts",
+            "serviceId": "agea-ortofoto-agea-2023-wmts",
+            "layerName": "AgEA_Ortofoto_AgEA_2023",
+            "title": "AgEA_Ortofoto_AgEA_2023",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287178,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-agea-ortofoto-agea-2024-wmts",
+            "serviceId": "agea-ortofoto-agea-2024-wmts",
+            "layerName": "AgEA_Ortofoto_AgEA_2024",
+            "title": "AgEA_Ortofoto_AgEA_2024",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287178,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmagini-capoluoghi-32",
+            "serviceId": "ortofoto-colore-capoluoghi",
+            "layerName": "OI.ORTOIMMAGINI.CAPOLUOGHI.32",
+            "title": "Copertura regioni zona WGS84-UTM32",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 80000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmagini-capoluoghi-33",
+            "serviceId": "ortofoto-colore-capoluoghi",
+            "layerName": "OI.ORTOIMMAGINI.CAPOLUOGHI.33",
+            "title": "Copertura regioni zona WGS84-UTM33",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 80000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmaginicolore-alluvione-messina-33",
+            "serviceId": "ortofoto-colore-alluvione-messina",
+            "layerName": "OI.ORTOIMMAGINICOLORE.ALLUVIONE.MESSINA.33",
+            "title": "Ortofoto",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmaginicolore-alluvione-piemonte-32",
+            "serviceId": "ortofoto-colore-alluvione-piemonte",
+            "layerName": "OI.ORTOIMMAGINICOLORE.ALLUVIONE.PIEMONTE.32",
+            "title": "Ortofoto",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmaginicolore-alluvione-sardegna-32",
+            "serviceId": "ortofoto-colore-alluvione-sardegna",
+            "layerName": "OI.ORTOIMMAGINICOLORE.ALLUVIONE.SARDEGNA.32",
+            "title": "Ortofoto",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmaginicolore-provincia-como-32",
+            "serviceId": "ortofoto-colore-provincia-como",
+            "layerName": "OI.ORTOIMMAGINICOLORE.PROVINCIA.COMO.32",
+            "title": "Ortofoto",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 100000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-it-oi-ortoimmaginicolore-sisma-aquila-33",
+            "serviceId": "ortofoto-colore-sisma-aquila",
+            "layerName": "OI.ORTOIMMAGINICOLORE.SISMA.AQUILA.33",
+            "title": "Ortofoto",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 200000,
+            "color": null,
+            "place": null,
+            "coverage": "national",
+            "bbox": [
+                6.62,
+                35.49,
+                18.52,
+                47.09
+            ],
+            "attribution": null
+        }
+    ]
+}

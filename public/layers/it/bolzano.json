@@ -1,0 +1,3223 @@
+{
+    "id": "IT-BZ",
+    "name": "Trentino-Alto Adige / Bolzano",
+    "bbox": [
+        10.38,
+        46.23,
+        12.48,
+        47.09
+    ],
+    "services": {
+        "p-bz-orthoimagery": {
+            "provider": "Trentino-Alto Adige / Bolzano",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://geoservices.buergernetz.bz.it/mapproxy/p_bz-Orthoimagery/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "gvcc-orthoimagery": {
+            "provider": "Trentino-Alto Adige / Bolzano",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://geoservices.buergernetz.bz.it/mapproxy/gvcc-Orthoimagery/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "p-bz-inspire": {
+            "provider": "Trentino-Alto Adige / Bolzano",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://geoservices8.civis.bz.it/geoserver/p_bz-Inspire/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "geoservices": {
+            "provider": "Trentino-Alto Adige / Bolzano",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "geoservices8": {
+            "provider": "Trentino-Alto Adige / Bolzano",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://geoservices8.civis.bz.it/geoserver/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "geoservices-wmts": {
+            "provider": "Trentino-Alto Adige / Bolzano",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://geoservices.buergernetz.bz.it/mapproxy/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "geoservices-wmts-2": {
+            "provider": "Trentino-Alto Adige / Bolzano",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://geoservices.buergernetz.bz.it/mapproxy/service",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-bz-aerial-1982-1985-bw",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-1982-1985-BW",
+            "title": "Orthofoto 1982/85 (BW) - Ortofoto 1982/85 (BW)",
+            "year": 1982,
+            "endYear": 1985,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-1982-1985-bw",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-1982-1985-BW",
+            "title": "Orthofoto 1982/85 (BW) - Ortofoto 1982/85 (BW)",
+            "year": 1982,
+            "endYear": 1985,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-1982-1985-bw-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-1982-1985-BW",
+            "title": "Orthofoto 1982/85 (BW) - Ortofoto 1982/85 (BW)",
+            "year": 1982,
+            "endYear": 1985,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-1982-1985-bw-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-1982-1985-BW",
+            "title": "Orthofoto 1982/85 (BW) - Ortofoto 1982/85 (BW)",
+            "year": 1982,
+            "endYear": 1985,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-1989-1990-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-1989-1990-RGB",
+            "title": "Orthofoto 1989/90 - Ortofoto 1989/90",
+            "year": 1989,
+            "endYear": 1990,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-1989-1990-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-1989-1990-RGB",
+            "title": "Orthofoto 1989/90 - Ortofoto 1989/90",
+            "year": 1989,
+            "endYear": 1990,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-1989-1990-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-1989-1990-RGB",
+            "title": "Orthofoto 1989/90 - Ortofoto 1989/90",
+            "year": 1989,
+            "endYear": 1990,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-1989-1990-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-1989-1990-RGB",
+            "title": "Orthofoto 1989/90 - Ortofoto 1989/90",
+            "year": 1989,
+            "endYear": 1990,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-1992-1997-bw",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-1992-1997-BW",
+            "title": "Orthofoto 1992/97 (BW) - Ortofoto 1992/97 (BW)",
+            "year": 1992,
+            "endYear": 1997,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-1992-1997-bw",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-1992-1997-BW",
+            "title": "Orthofoto 1992/97 (BW) - Ortofoto 1992/97 (BW)",
+            "year": 1992,
+            "endYear": 1997,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-1992-1997-bw-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-1992-1997-BW",
+            "title": "Orthofoto 1992/97 (BW) - Ortofoto 1992/97 (BW)",
+            "year": 1992,
+            "endYear": 1997,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-1992-1997-bw-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-1992-1997-BW",
+            "title": "Orthofoto 1992/97 (BW) - Ortofoto 1992/97 (BW)",
+            "year": 1992,
+            "endYear": 1997,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-1999-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-1999-RGB",
+            "title": "Orthofoto 1999 - Ortofoto 1999",
+            "year": 1999,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-1999-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-1999-RGB",
+            "title": "Orthofoto 1999 - Ortofoto 1999",
+            "year": 1999,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-1999-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-1999-RGB",
+            "title": "Orthofoto 1999 - Ortofoto 1999",
+            "year": 1999,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-1999-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-1999-RGB",
+            "title": "Orthofoto 1999 - Ortofoto 1999",
+            "year": 1999,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2000-rgb",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2000-RGB",
+            "title": "Orthofoto Gemeinden 2000 - Ortofoto comunale 2000",
+            "year": 2000,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2000-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2000-RGB",
+            "title": "Orthofoto Gemeinden 2000 - Ortofoto comunale 2000",
+            "year": 2000,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2000-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2000-RGB",
+            "title": "Orthofoto Gemeinden 2000 - Ortofoto comunale 2000",
+            "year": 2000,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2000-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2000-RGB",
+            "title": "Orthofoto Gemeinden 2000 - Ortofoto comunale 2000",
+            "year": 2000,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2003-bw",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2003-BW",
+            "title": "Orthofoto 2003 (BW) - Ortofoto 2003 (BW)",
+            "year": 2003,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2003-bw",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2003-BW",
+            "title": "Orthofoto 2003 (BW) - Ortofoto 2003 (BW)",
+            "year": 2003,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2003-bw-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2003-BW",
+            "title": "Orthofoto 2003 (BW) - Ortofoto 2003 (BW)",
+            "year": 2003,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2003-bw-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2003-BW",
+            "title": "Orthofoto 2003 (BW) - Ortofoto 2003 (BW)",
+            "year": 2003,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2006-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2006-RGB",
+            "title": "Orthofoto 2006 - Ortofoto 2006",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2006-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2006-RGB",
+            "title": "Orthofoto 2006 - Ortofoto 2006",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2006-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2006-RGB",
+            "title": "Orthofoto 2006 - Ortofoto 2006",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2006-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2006-RGB",
+            "title": "Orthofoto 2006 - Ortofoto 2006",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2006-rgb-2",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2006-RGB",
+            "title": "Orthofoto Gemeinden 2006 - Ortofoto comunale 2006",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2006-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2006-RGB",
+            "title": "Orthofoto Gemeinden 2006 - Ortofoto comunale 2006",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2006-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2006-RGB",
+            "title": "Orthofoto Gemeinden 2006 - Ortofoto comunale 2006",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2006-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2006-RGB",
+            "title": "Orthofoto Gemeinden 2006 - Ortofoto comunale 2006",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2007-rgb",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2007-RGB",
+            "title": "Orthofoto Gemeinden 2007 - Ortofoto comunale 2007",
+            "year": 2007,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2007-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2007-RGB",
+            "title": "Orthofoto Gemeinden 2007 - Ortofoto comunale 2007",
+            "year": 2007,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2007-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2007-RGB",
+            "title": "Orthofoto Gemeinden 2007 - Ortofoto comunale 2007",
+            "year": 2007,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2007-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2007-RGB",
+            "title": "Orthofoto Gemeinden 2007 - Ortofoto comunale 2007",
+            "year": 2007,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2008-agea-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2008-AgEA-RGB",
+            "title": "Orthofoto 2008 Ag.E.A. - Ortofoto 2008 Ag.E.A.",
+            "year": 2008,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2008-agea-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2008-AgEA-RGB",
+            "title": "Orthofoto 2008 Ag.E.A. - Ortofoto 2008 Ag.E.A.",
+            "year": 2008,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2008-agea-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2008-AgEA-RGB",
+            "title": "Orthofoto 2008 Ag.E.A. - Ortofoto 2008 Ag.E.A.",
+            "year": 2008,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2008-agea-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2008-AgEA-RGB",
+            "title": "Orthofoto 2008 Ag.E.A. - Ortofoto 2008 Ag.E.A.",
+            "year": 2008,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2008-rgb",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2008-RGB",
+            "title": "Orthofoto Gemeinden 2008 - Ortofoto comunale 2008",
+            "year": 2008,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2008-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2008-RGB",
+            "title": "Orthofoto Gemeinden 2008 - Ortofoto comunale 2008",
+            "year": 2008,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2008-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2008-RGB",
+            "title": "Orthofoto Gemeinden 2008 - Ortofoto comunale 2008",
+            "year": 2008,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2008-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2008-RGB",
+            "title": "Orthofoto Gemeinden 2008 - Ortofoto comunale 2008",
+            "year": 2008,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2009-rgb",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2009-RGB",
+            "title": "Orthofoto Gemeinden 2009 - Ortofoto comunale 2009",
+            "year": 2009,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2009-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2009-RGB",
+            "title": "Orthofoto Gemeinden 2009 - Ortofoto comunale 2009",
+            "year": 2009,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2009-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2009-RGB",
+            "title": "Orthofoto Gemeinden 2009 - Ortofoto comunale 2009",
+            "year": 2009,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2009-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2009-RGB",
+            "title": "Orthofoto Gemeinden 2009 - Ortofoto comunale 2009",
+            "year": 2009,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2010-rgb",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2010-RGB",
+            "title": "Orthofoto Gemeinden 2010 - Ortofoto comunale 2010",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2010-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2010-RGB",
+            "title": "Orthofoto Gemeinden 2010 - Ortofoto comunale 2010",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2010-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2010-RGB",
+            "title": "Orthofoto Gemeinden 2010 - Ortofoto comunale 2010",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2010-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2010-RGB",
+            "title": "Orthofoto Gemeinden 2010 - Ortofoto comunale 2010",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2011-agea-cir",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2011-AgEA-CIR",
+            "title": "Orthofoto 2011 Ag.E.A. (NIR) - Ortofoto 2011 Ag.E.A. (CIR)",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2011-agea-cir",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2011-AgEA-CIR",
+            "title": "Orthofoto 2011 Ag.E.A. (NIR) - Ortofoto 2011 Ag.E.A. (CIR)",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2011-agea-cir-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2011-AgEA-CIR",
+            "title": "Orthofoto 2011 Ag.E.A. (NIR) - Ortofoto 2011 Ag.E.A. (CIR)",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2011-agea-cir-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2011-AgEA-CIR",
+            "title": "Orthofoto 2011 Ag.E.A. (NIR) - Ortofoto 2011 Ag.E.A. (CIR)",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2011-agea-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2011-AgEA-RGB",
+            "title": "Orthofoto 2011 Ag.E.A. - Ortofoto 2011 Ag.E.A.",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2011-agea-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2011-AgEA-RGB",
+            "title": "Orthofoto 2011 Ag.E.A. - Ortofoto 2011 Ag.E.A.",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2011-agea-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2011-AgEA-RGB",
+            "title": "Orthofoto 2011 Ag.E.A. - Ortofoto 2011 Ag.E.A.",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2011-agea-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2011-AgEA-RGB",
+            "title": "Orthofoto 2011 Ag.E.A. - Ortofoto 2011 Ag.E.A.",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2011-rgb-20cm",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2011-RGB-20CM",
+            "title": "Orthofoto 2011 Talboden - Ortofoto 2011 fondovalle",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2011-rgb-20cm",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2011-RGB-20CM",
+            "title": "Orthofoto 2011 Talboden - Ortofoto 2011 fondovalle",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2011-rgb-20cm-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2011-RGB-20CM",
+            "title": "Orthofoto 2011 Talboden - Ortofoto 2011 fondovalle",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2011-rgb-20cm-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2011-RGB-20CM",
+            "title": "Orthofoto 2011 Talboden - Ortofoto 2011 fondovalle",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2011-rgb",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2011-RGB",
+            "title": "Orthofoto Gemeinden 2011 - Ortofoto comunale 2011",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2011-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2011-RGB",
+            "title": "Orthofoto Gemeinden 2011 - Ortofoto comunale 2011",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2011-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2011-RGB",
+            "title": "Orthofoto Gemeinden 2011 - Ortofoto comunale 2011",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2011-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2011-RGB",
+            "title": "Orthofoto Gemeinden 2011 - Ortofoto comunale 2011",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2012-rgb",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2012-RGB",
+            "title": "Orthofoto Gemeinden 2012 - Ortofoto comunale 2012",
+            "year": 2012,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2012-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2012-RGB",
+            "title": "Orthofoto Gemeinden 2012 - Ortofoto comunale 2012",
+            "year": 2012,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2012-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2012-RGB",
+            "title": "Orthofoto Gemeinden 2012 - Ortofoto comunale 2012",
+            "year": 2012,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2012-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2012-RGB",
+            "title": "Orthofoto Gemeinden 2012 - Ortofoto comunale 2012",
+            "year": 2012,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2014-agea-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2014-AgEA-RGB",
+            "title": "Orthofoto 2014 (Ag.E.A.) - Ortofoto 2014 (Ag.E.A.)",
+            "year": 2014,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2014-agea-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2014-AgEA-RGB",
+            "title": "Orthofoto 2014 (Ag.E.A.) - Ortofoto 2014 (Ag.E.A.)",
+            "year": 2014,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2014-agea-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2014-AgEA-RGB",
+            "title": "Orthofoto 2014 (Ag.E.A.) - Ortofoto 2014 (Ag.E.A.)",
+            "year": 2014,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2014-agea-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2014-AgEA-RGB",
+            "title": "Orthofoto 2014 (Ag.E.A.) - Ortofoto 2014 (Ag.E.A.)",
+            "year": 2014,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2014-cir",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2014-CIR",
+            "title": "Orthofoto 2014 (NIR) - Ortofoto 2014  (CIR)",
+            "year": 2014,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2014-cir",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2014-CIR",
+            "title": "Orthofoto 2014 (NIR) - Ortofoto 2014  (CIR)",
+            "year": 2014,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2014-cir-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2014-CIR",
+            "title": "Orthofoto 2014 (NIR) - Ortofoto 2014  (CIR)",
+            "year": 2014,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2014-cir-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2014-CIR",
+            "title": "Orthofoto 2014 (NIR) - Ortofoto 2014  (CIR)",
+            "year": 2014,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2014-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2014-RGB",
+            "title": "Orthofoto 2014 - Ortofoto 2014",
+            "year": 2014,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2014-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2014-RGB",
+            "title": "Orthofoto 2014 - Ortofoto 2014",
+            "year": 2014,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2014-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2014-RGB",
+            "title": "Orthofoto 2014 - Ortofoto 2014",
+            "year": 2014,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2014-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2014-RGB",
+            "title": "Orthofoto 2014 - Ortofoto 2014",
+            "year": 2014,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-oown-basemapimagery-aerial-2015-worldimagery",
+            "serviceId": "geoservices",
+            "layerName": "oown-BasemapImagery:Aerial-2015-WorldImagery",
+            "title": "ESRI World Imagery 2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-oown-basemapimagery-aerial-2015-worldimagery-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "oown-BasemapImagery:Aerial-2015-WorldImagery",
+            "title": "ESRI World Imagery 2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-oown-basemapimagery-aerial-2015-worldimagery-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "oown-BasemapImagery:Aerial-2015-WorldImagery",
+            "title": "ESRI World Imagery 2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2015-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2015-RGB",
+            "title": "Orthofoto 2015 - Ortofoto 2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2015-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2015-RGB",
+            "title": "Orthofoto 2015 - Ortofoto 2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2015-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2015-RGB",
+            "title": "Orthofoto 2015 - Ortofoto 2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2015-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2015-RGB",
+            "title": "Orthofoto 2015 - Ortofoto 2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2015-rgb-2",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2015-RGB",
+            "title": "Orthofoto Gemeinden 2015 - Ortofoto comunale 2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2015-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2015-RGB",
+            "title": "Orthofoto Gemeinden 2015 - Ortofoto comunale 2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2015-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2015-RGB",
+            "title": "Orthofoto Gemeinden 2015 - Ortofoto comunale 2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2015-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2015-RGB",
+            "title": "Orthofoto Gemeinden 2015 - Ortofoto comunale 2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2016-2017-glaciers-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2016-2017-Glaciers-RGB",
+            "title": "Orthofoto 2016/17 Gletscher - Ortofoto 2016/17 ghiacciai",
+            "year": 2016,
+            "endYear": 2017,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2016-2017-glaciers-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2016-2017-Glaciers-RGB",
+            "title": "Orthofoto 2016/17 Gletscher - Ortofoto 2016/17 ghiacciai",
+            "year": 2016,
+            "endYear": 2017,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2016-2017-glaciers-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2016-2017-Glaciers-RGB",
+            "title": "Orthofoto 2016/17 Gletscher - Ortofoto 2016/17 ghiacciai",
+            "year": 2016,
+            "endYear": 2017,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2016-2017-glaciers-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2016-2017-Glaciers-RGB",
+            "title": "Orthofoto 2016/17 Gletscher - Ortofoto 2016/17 ghiacciai",
+            "year": 2016,
+            "endYear": 2017,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2017-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2017-RGB",
+            "title": "Orthofoto 2017 - Ortofoto 2017",
+            "year": 2017,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2017-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2017-RGB",
+            "title": "Orthofoto 2017 - Ortofoto 2017",
+            "year": 2017,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2017-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2017-RGB",
+            "title": "Orthofoto 2017 - Ortofoto 2017",
+            "year": 2017,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2017-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2017-RGB",
+            "title": "Orthofoto 2017 - Ortofoto 2017",
+            "year": 2017,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2017-rgb-2",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2017-RGB",
+            "title": "Orthofoto Gemeinden 2017 - Ortofoto comunale 2017",
+            "year": 2017,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2017-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2017-RGB",
+            "title": "Orthofoto Gemeinden 2017 - Ortofoto comunale 2017",
+            "year": 2017,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2017-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2017-RGB",
+            "title": "Orthofoto Gemeinden 2017 - Ortofoto comunale 2017",
+            "year": 2017,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2017-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2017-RGB",
+            "title": "Orthofoto Gemeinden 2017 - Ortofoto comunale 2017",
+            "year": 2017,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2018-rgb",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2018-RGB",
+            "title": "Orthofoto Gemeinden 2018 - Ortofoto comunale 2018",
+            "year": 2018,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2018-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2018-RGB",
+            "title": "Orthofoto Gemeinden 2018 - Ortofoto comunale 2018",
+            "year": 2018,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2018-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2018-RGB",
+            "title": "Orthofoto Gemeinden 2018 - Ortofoto comunale 2018",
+            "year": 2018,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2018-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2018-RGB",
+            "title": "Orthofoto Gemeinden 2018 - Ortofoto comunale 2018",
+            "year": 2018,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2019-rgb",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2019-RGB",
+            "title": "Orthofoto Gemeinden 2019 - Ortofoto comunale 2019",
+            "year": 2019,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2019-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2019-RGB",
+            "title": "Orthofoto Gemeinden 2019 - Ortofoto comunale 2019",
+            "year": 2019,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2019-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2019-RGB",
+            "title": "Orthofoto Gemeinden 2019 - Ortofoto comunale 2019",
+            "year": 2019,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2019-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2019-RGB",
+            "title": "Orthofoto Gemeinden 2019 - Ortofoto comunale 2019",
+            "year": 2019,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2020-cir",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2020-CIR",
+            "title": "Orthofoto 2020 (NIR) - Ortofoto 2020 (CIR)",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2020-cir",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2020-CIR",
+            "title": "Orthofoto 2020 (NIR) - Ortofoto 2020 (CIR)",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2020-cir-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2020-CIR",
+            "title": "Orthofoto 2020 (NIR) - Ortofoto 2020 (CIR)",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2020-cir-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2020-CIR",
+            "title": "Orthofoto 2020 (NIR) - Ortofoto 2020 (CIR)",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2020-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2020-RGB",
+            "title": "Orthofoto 2020 - Ortofoto 2020",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2020-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2020-RGB",
+            "title": "Orthofoto 2020 - Ortofoto 2020",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2020-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2020-RGB",
+            "title": "Orthofoto 2020 - Ortofoto 2020",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2020-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2020-RGB",
+            "title": "Orthofoto 2020 - Ortofoto 2020",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2020-rgb-2",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2020-RGB",
+            "title": "Orthofoto Gemeinden 2020 - Ortofoto comunale 2020",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2020-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2020-RGB",
+            "title": "Orthofoto Gemeinden 2020 - Ortofoto comunale 2020",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2020-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2020-RGB",
+            "title": "Orthofoto Gemeinden 2020 - Ortofoto comunale 2020",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2020-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2020-RGB",
+            "title": "Orthofoto Gemeinden 2020 - Ortofoto comunale 2020",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2021-rgb",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2021-RGB",
+            "title": "Orthofoto Gemeinden 2021 - Ortofoto comunale 2021",
+            "year": 2021,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2021-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2021-RGB",
+            "title": "Orthofoto Gemeinden 2021 - Ortofoto comunale 2021",
+            "year": 2021,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2021-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2021-RGB",
+            "title": "Orthofoto Gemeinden 2021 - Ortofoto comunale 2021",
+            "year": 2021,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2021-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2021-RGB",
+            "title": "Orthofoto Gemeinden 2021 - Ortofoto comunale 2021",
+            "year": 2021,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2022-rgb",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2022-RGB",
+            "title": "Orthofoto Gemeinden 2022 - Ortofoto comunale 2022",
+            "year": 2022,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2022-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2022-RGB",
+            "title": "Orthofoto Gemeinden 2022 - Ortofoto comunale 2022",
+            "year": 2022,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2022-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2022-RGB",
+            "title": "Orthofoto Gemeinden 2022 - Ortofoto comunale 2022",
+            "year": 2022,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2022-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2022-RGB",
+            "title": "Orthofoto Gemeinden 2022 - Ortofoto comunale 2022",
+            "year": 2022,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2023-cir",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2023-CIR",
+            "title": "Orthofoto 2023 (NIR) - Ortofoto 2023 (CIR)",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2023-cir",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2023-CIR",
+            "title": "Orthofoto 2023 (NIR) - Ortofoto 2023 (CIR)",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2023-cir-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2023-CIR",
+            "title": "Orthofoto 2023 (NIR) - Ortofoto 2023 (CIR)",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2023-cir-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2023-CIR",
+            "title": "Orthofoto 2023 (NIR) - Ortofoto 2023 (CIR)",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2023-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2023-RGB",
+            "title": "Orthofoto 2023 - Ortofoto 2023",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2023-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2023-RGB",
+            "title": "Orthofoto 2023 - Ortofoto 2023",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2023-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2023-RGB",
+            "title": "Orthofoto 2023 - Ortofoto 2023",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2023-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2023-RGB",
+            "title": "Orthofoto 2023 - Ortofoto 2023",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2023-glaciers-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2023-Glaciers-RGB",
+            "title": "Orthofoto 2023 Gletscher - Ortofoto 2023 ghiacciai",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2023-glaciers-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2023-Glaciers-RGB",
+            "title": "Orthofoto 2023 Gletscher - Ortofoto 2023 ghiacciai",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2023-glaciers-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2023-Glaciers-RGB",
+            "title": "Orthofoto 2023 Gletscher - Ortofoto 2023 ghiacciai",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2023-glaciers-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2023-Glaciers-RGB",
+            "title": "Orthofoto 2023 Gletscher - Ortofoto 2023 ghiacciai",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2023-rgb-2",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2023-RGB",
+            "title": "Orthofoto Gemeinden 2023 - Ortofoto comunale 2023",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2023-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2023-RGB",
+            "title": "Orthofoto Gemeinden 2023 - Ortofoto comunale 2023",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2023-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2023-RGB",
+            "title": "Orthofoto Gemeinden 2023 - Ortofoto comunale 2023",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2023-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2023-RGB",
+            "title": "Orthofoto Gemeinden 2023 - Ortofoto comunale 2023",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2024-etschadige-rgb",
+            "serviceId": "p-bz-orthoimagery",
+            "layerName": "Aerial-2024-EtschAdige-RGB",
+            "title": "Orthofoto 2024 Etsch - Ortofoto 2024 Adige",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2024-etschadige-rgb",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-Orthoimagery:Aerial-2024-EtschAdige-RGB",
+            "title": "Orthofoto 2024 Etsch - Ortofoto 2024 Adige",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2024-etschadige-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-Orthoimagery:Aerial-2024-EtschAdige-RGB",
+            "title": "Orthofoto 2024 Etsch - Ortofoto 2024 Adige",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-orthoimagery-aerial-2024-etschadige-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-Orthoimagery:Aerial-2024-EtschAdige-RGB",
+            "title": "Orthofoto 2024 Etsch - Ortofoto 2024 Adige",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-aerial-2024-rgb",
+            "serviceId": "gvcc-orthoimagery",
+            "layerName": "Aerial-2024-RGB",
+            "title": "Orthofoto Gemeinden 2024 - Ortofoto comunale 2024",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2024-rgb",
+            "serviceId": "geoservices",
+            "layerName": "gvcc-Orthoimagery:Aerial-2024-RGB",
+            "title": "Orthofoto Gemeinden 2024 - Ortofoto comunale 2024",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2024-rgb-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "gvcc-Orthoimagery:Aerial-2024-RGB",
+            "title": "Orthofoto Gemeinden 2024 - Ortofoto comunale 2024",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-gvcc-orthoimagery-aerial-2024-rgb-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "gvcc-Orthoimagery:Aerial-2024-RGB",
+            "title": "Orthofoto Gemeinden 2024 - Ortofoto comunale 2024",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-basemap-basemap-meteo-aerial",
+            "serviceId": "geoservices",
+            "layerName": "p_bz-BaseMap:Basemap-Meteo-Aerial",
+            "title": "Grundkarte P_BZ: Meteo Luftbild - Mappa di baseP_BZ: Meteo Aereo",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-basemap-basemap-meteo-aerial-wmts",
+            "serviceId": "geoservices-wmts",
+            "layerName": "p_bz-BaseMap:Basemap-Meteo-Aerial",
+            "title": "Grundkarte P_BZ: Meteo Luftbild - Mappa di baseP_BZ: Meteo Aereo",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-basemap-basemap-meteo-aerial-wmts-2",
+            "serviceId": "geoservices-wmts-2",
+            "layerName": "p_bz-BaseMap:Basemap-Meteo-Aerial",
+            "title": "Grundkarte P_BZ: Meteo Luftbild - Mappa di baseP_BZ: Meteo Aereo",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287176,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-oi-orthoimagecoverage",
+            "serviceId": "p-bz-inspire",
+            "layerName": "OI.OrthoimageCoverage",
+            "title": "Orthoimage coverage",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-bz-p-bz-inspire-oi-orthoimagecoverage",
+            "serviceId": "geoservices8",
+            "layerName": "p_bz-Inspire:OI.OrthoimageCoverage",
+            "title": "Orthoimage coverage",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.38,
+                46.23,
+                12.48,
+                47.09
+            ],
+            "attribution": null
+        }
+    ]
+}

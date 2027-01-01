@@ -1,0 +1,411 @@
+{
+    "id": "IT-88",
+    "name": "Sardegna",
+    "bbox": [
+        8.13,
+        38.86,
+        9.83,
+        41.31
+    ],
+    "services": {
+        "geoserverraster": {
+            "provider": "Sardegna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://webgis.regione.sardegna.it/geoserverraster/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-sa-raster-ortofoto-1940-1945",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:ortofoto_1940_1945",
+            "title": "Ortofoto 1940-1945",
+            "year": 1940,
+            "endYear": 1945,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-ortofoto-1954-1955",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:ortofoto_1954_1955",
+            "title": "Ortofoto 1954-1955",
+            "year": 1954,
+            "endYear": 1955,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-ortofoto-1968",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:ortofoto_1968",
+            "title": "Ortofoto 1968",
+            "year": 1968,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-ortofoto-1977-1978",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:ortofoto_1977_1978",
+            "title": "Ortofoto 1977-1978",
+            "year": 1977,
+            "endYear": 1978,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-ortofoto-1997",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:ortofoto_1997",
+            "title": "Ortofoto 1997",
+            "year": 1997,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-ortofoto-1997-costa",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:ortofoto_1997_costa",
+            "title": "Ortofoto costa 1997",
+            "year": 1997,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-ortofoto-1998-1999",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:ortofoto_1998_1999",
+            "title": "Ortofoto 1998-1999",
+            "year": 1998,
+            "endYear": 1999,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-ortofoto-2003",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:ortofoto_2003",
+            "title": "Ortofoto 2003",
+            "year": 2003,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-mosaico-ortofoto-2006",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:Mosaico_ortofoto_2006",
+            "title": "Mosaico ortofoto 2006",
+            "year": 2006,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-ortofoto-2006-2008-costa",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:ortofoto_2006_2008_costa",
+            "title": "Ortofoto 2006-2008 costa",
+            "year": 2006,
+            "endYear": 2008,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-mosaico-ortofoto-2010-2011-cm",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:Mosaico_ortofoto_2010-2011_CM",
+            "title": "Mosaico ortofoto 2010-2011 CM",
+            "year": 2010,
+            "endYear": 2011,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-ortofoto-2010",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:ortofoto_2010",
+            "title": "Ortofoto 2010",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-mosaico-ortofoto-2013-cu",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:Mosaico_ortofoto_2013_CU",
+            "title": "Mosaico ortofoto 2013 cu",
+            "year": 2013,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-ortofoto-2013",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:ortofoto_2013",
+            "title": "Ortofoto 2013",
+            "year": 2013,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-ortofoto-2016",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:ortofoto_2016",
+            "title": "Ortofoto 2016",
+            "year": 2016,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-mosaico-ortofoto-2019",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:Mosaico_ortofoto_2019",
+            "title": "Mosaico ortofoto 2019",
+            "year": 2019,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-mosaico-ortofoto-2022",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:Mosaico_ortofoto_2022",
+            "title": "Mosaico ortofoto 2022",
+            "year": 2022,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-mosaico-ortofoto-costa-2022",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:Mosaico_ortofoto_costa_2022",
+            "title": "Mosaico ortofoto costa 2022",
+            "year": 2022,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-mosaico-ortofoto-2025",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:Mosaico_ortofoto_2025",
+            "title": "Mosaico ortofoto 2025",
+            "year": 2025,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-sa-raster-ortofoto-2004",
+            "serviceId": "geoserverraster",
+            "layerName": "raster:ortofoto_2004",
+            "title": "Ortofoto_2004",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.13,
+                38.86,
+                9.83,
+                41.31
+            ],
+            "attribution": null
+        }
+    ]
+}

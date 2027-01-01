@@ -1,0 +1,254 @@
+{
+    "id": "IT-75",
+    "name": "Puglia",
+    "bbox": [
+        14.93,
+        39.79,
+        18.52,
+        42.19
+    ],
+    "services": {
+        "basemaps-ortofoto2006": {
+            "provider": "Puglia",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://webapps.sit.puglia.it/arcgis/services/BaseMaps/Ortofoto2006/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemaps-ortofoto2010": {
+            "provider": "Puglia",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://webapps.sit.puglia.it/arcgis/services/BaseMaps/Ortofoto2010/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemaps-ortofoto2011": {
+            "provider": "Puglia",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://webapps.sit.puglia.it/arcgis/services/BaseMaps/Ortofoto2011/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemaps-ortofoto2013": {
+            "provider": "Puglia",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://webapps.sit.puglia.it/arcgis/services/BaseMaps/Ortofoto2013/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemaps-ortofoto2015": {
+            "provider": "Puglia",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://webapps.sit.puglia.it/arcgis/services/BaseMaps/Ortofoto2015/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemaps-ortofoto2016": {
+            "provider": "Puglia",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://webapps.sit.puglia.it/arcgis/services/BaseMaps/Ortofoto2016/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemaps-ortofoto2019": {
+            "provider": "Puglia",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://webapps.sit.puglia.it/arcgis/services/BaseMaps/Ortofoto2019/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemaps-ortofoto2023": {
+            "provider": "Puglia",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://webapps.sit.puglia.it/arcgis/services/BaseMaps/Ortofoto2023/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-pu-0",
+            "serviceId": "basemaps-ortofoto2006",
+            "layerName": "0",
+            "title": "Ortofoto2006",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                14.93,
+                39.79,
+                18.52,
+                42.19
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pu-0-2",
+            "serviceId": "basemaps-ortofoto2010",
+            "layerName": "0",
+            "title": "Ortofoto2010",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                14.93,
+                39.79,
+                18.52,
+                42.19
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pu-0-3",
+            "serviceId": "basemaps-ortofoto2011",
+            "layerName": "0",
+            "title": "Ortofoto2011",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                14.93,
+                39.79,
+                18.52,
+                42.19
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pu-0-4",
+            "serviceId": "basemaps-ortofoto2013",
+            "layerName": "0",
+            "title": "Ortofoto2013",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                14.93,
+                39.79,
+                18.52,
+                42.19
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pu-0-5",
+            "serviceId": "basemaps-ortofoto2015",
+            "layerName": "0",
+            "title": "Ortofoto2015",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                14.93,
+                39.79,
+                18.52,
+                42.19
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pu-0-6",
+            "serviceId": "basemaps-ortofoto2016",
+            "layerName": "0",
+            "title": "Ortofoto2016",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                14.93,
+                39.79,
+                18.52,
+                42.19
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pu-0-7",
+            "serviceId": "basemaps-ortofoto2019",
+            "layerName": "0",
+            "title": "Ortofoto2019",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                14.93,
+                39.79,
+                18.52,
+                42.19
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-pu-0-8",
+            "serviceId": "basemaps-ortofoto2023",
+            "layerName": "0",
+            "title": "Ortofoto2023",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                14.93,
+                39.79,
+                18.52,
+                42.19
+            ],
+            "attribution": null
+        }
+    ]
+}

@@ -1,0 +1,234 @@
+{
+    "id": "IT-65",
+    "name": "Abruzzo",
+    "bbox": [
+        13.01,
+        41.68,
+        14.78,
+        42.9
+    ],
+    "services": {
+        "erdas-iws": {
+            "provider": "Abruzzo",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://geocatalogo.regione.abruzzo.it/erdas-iws/ogc/wms/",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-ab-mosaici-utm-wgs84-orto2010-agea-ecw",
+            "serviceId": "erdas-iws",
+            "layerName": "Mosaici_UTM-WGS84_Orto2010_AGEA.ecw",
+            "title": "Ortofoto digitale a colori delle Province de L'Aquila, Pescara e Teramo- Anno 2010",
+            "year": 2010,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                13.01,
+                41.68,
+                14.78,
+                42.9
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ab-mosaici-utm-wgs84",
+            "serviceId": "erdas-iws",
+            "layerName": "Mosaici_UTM-WGS84_.",
+            "title": "Ortofoto 2016 AGE",
+            "year": 2016,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                13.01,
+                41.68,
+                14.78,
+                42.9
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ab-mosaici-utm-wgs84-ortofoto-2019-agea-nir-ecw",
+            "serviceId": "erdas-iws",
+            "layerName": "Mosaici_UTM-WGS84_Ortofoto_2019_AGEA_NIR.ecw",
+            "title": "Ortofoto 2019 AGEA NIR",
+            "year": 2019,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                13.01,
+                41.68,
+                14.78,
+                42.9
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ab-mosaici-utm-wgs84-ortofoto-2019-agea-rgb-ecw",
+            "serviceId": "erdas-iws",
+            "layerName": "Mosaici_UTM-WGS84_Ortofoto_2019_AGEA_RGB.ecw",
+            "title": "Ortofoto 2019 AGEA RGB",
+            "year": 2019,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                13.01,
+                41.68,
+                14.78,
+                42.9
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ab-mosaici-utm-wgs84-ortofoto-2022-agea-nir-ecw",
+            "serviceId": "erdas-iws",
+            "layerName": "Mosaici_UTM-WGS84_Ortofoto_2022_AGEA_NIR.ecw",
+            "title": "Ortofoto 2022 AGEA NIR",
+            "year": 2022,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                13.01,
+                41.68,
+                14.78,
+                42.9
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ab-mosaici-utm-wgs84-ortofoto-2022-agea-rgb-ecw",
+            "serviceId": "erdas-iws",
+            "layerName": "Mosaici_UTM-WGS84_Ortofoto_2022_AGEA_RGB.ecw",
+            "title": "Ortofoto 2022 AGEA RGB",
+            "year": 2022,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                13.01,
+                41.68,
+                14.78,
+                42.9
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ab-mosaici-utm-wgs84-ortofoto2013-ecw",
+            "serviceId": "erdas-iws",
+            "layerName": "Mosaici_UTM-WGS84_Ortofoto2013.ecw",
+            "title": "Ortofoto2013.ecw",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                13.01,
+                41.68,
+                14.78,
+                42.9
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ab-mosaici-utm-wgs84-ortofoto2014-linea-costa-ecw",
+            "serviceId": "erdas-iws",
+            "layerName": "Mosaici_UTM-WGS84_Ortofoto2014_Linea_Costa.ecw",
+            "title": "Ortofoto2014_Linea_Costa.ecw",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                13.01,
+                41.68,
+                14.78,
+                42.9
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ab-mosaici-utm-wgs84-ortofotochieti2009-wgs84-ecw",
+            "serviceId": "erdas-iws",
+            "layerName": "Mosaici_UTM-WGS84_OrtofotoChieti2009_WGS84.ecw",
+            "title": "OrtofotoChieti2009_WGS84.ecw",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                13.01,
+                41.68,
+                14.78,
+                42.9
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ab-mosaici-utm-wgs84-ortofotocratere2009-wgs84-ecw",
+            "serviceId": "erdas-iws",
+            "layerName": "Mosaici_UTM-WGS84_OrtofotoCratere2009_WGS84.ecw",
+            "title": "OrtofotoCratere2009_WGS84.ecw",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                13.01,
+                41.68,
+                14.78,
+                42.9
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ab-mosaici-utm-wgs84-ortofotopostsisma-wgs84-ecw",
+            "serviceId": "erdas-iws",
+            "layerName": "Mosaici_UTM-WGS84_OrtofotoPostSisma_WGS84.ecw",
+            "title": "OrtofotoPostSisma_WGS84.ecw",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                13.01,
+                41.68,
+                14.78,
+                42.9
+            ],
+            "attribution": null
+        }
+    ]
+}

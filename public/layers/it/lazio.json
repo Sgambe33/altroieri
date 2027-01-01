@@ -1,0 +1,217 @@
+{
+    "id": "IT-62",
+    "name": "Lazio",
+    "bbox": [
+        11.45,
+        41.2,
+        14.03,
+        42.84
+    ],
+    "services": {
+        "geonode": {
+            "provider": "Lazio",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://geoportale.regione.lazio.it/geoserver/geonode/wms",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-lz-1954-volo-gai-cog",
+            "serviceId": "geonode",
+            "layerName": "1954_VOLO_GAI_COG",
+            "title": "1954 - VOLO GAI",
+            "year": 1954,
+            "scale": null,
+            "maxScaleDenominator": 2500000,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.45,
+                41.2,
+                14.03,
+                42.84
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lz-1998-1999-it2000-25833-cog",
+            "serviceId": "geonode",
+            "layerName": "1998_1999_IT2000_25833_COG",
+            "title": "Ortofoto IT2000 v. 1998/1999",
+            "year": 1998,
+            "endYear": 1999,
+            "scale": null,
+            "maxScaleDenominator": 2500000,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.45,
+                41.2,
+                14.03,
+                42.84
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lz-2002-2003-cgr-25833-cog",
+            "serviceId": "geonode",
+            "layerName": "2002_2003_CGR_25833_COG",
+            "title": "Ortofoto CGR 2002/03",
+            "year": 2002,
+            "endYear": 2003,
+            "scale": null,
+            "maxScaleDenominator": 2500000,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.45,
+                41.2,
+                14.03,
+                42.84
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lz-2005-it2000nr-25833-cog",
+            "serviceId": "geonode",
+            "layerName": "2005_IT2000NR_25833_COG",
+            "title": "Ortofoto IT2000NR v. 2005",
+            "year": 2005,
+            "scale": null,
+            "maxScaleDenominator": 2500000,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.45,
+                41.2,
+                14.03,
+                42.84
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lz-2008-agea-25833-cog",
+            "serviceId": "geonode",
+            "layerName": "2008_AGEA_25833_COG",
+            "title": "Ortofoto AGEA v. 2008",
+            "year": 2008,
+            "scale": null,
+            "maxScaleDenominator": 2500000,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.45,
+                41.2,
+                14.03,
+                42.84
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lz-2011-agea-25833-cog",
+            "serviceId": "geonode",
+            "layerName": "2011_AGEA_25833_COG",
+            "title": "Ortofoto AGEA v. 2011",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": 2500000,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.45,
+                41.2,
+                14.03,
+                42.84
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lz-2014-agea-25833-cog",
+            "serviceId": "geonode",
+            "layerName": "2014_AGEA_25833_COG",
+            "title": "Ortofoto AGEA v. 2014",
+            "year": 2014,
+            "scale": null,
+            "maxScaleDenominator": 2500000,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.45,
+                41.2,
+                14.03,
+                42.84
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lz-2017-agea-25833-cog",
+            "serviceId": "geonode",
+            "layerName": "2017_AGEA_25833_COG",
+            "title": "Ortofoto AGEA v. 2017",
+            "year": 2017,
+            "scale": null,
+            "maxScaleDenominator": 2500000,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.45,
+                41.2,
+                14.03,
+                42.84
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lz-2020-agea-25833-cog",
+            "serviceId": "geonode",
+            "layerName": "2020_AGEA_25833_COG",
+            "title": "Ortofoto AGEA v. 2020",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": 2500000,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.45,
+                41.2,
+                14.03,
+                42.84
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lz-2023-agea-25833-cog",
+            "serviceId": "geonode",
+            "layerName": "2023_AGEA_25833_COG",
+            "title": "Ortofoto AGEA v. 2023",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.45,
+                41.2,
+                14.03,
+                42.84
+            ],
+            "attribution": null
+        }
+    ]
+}

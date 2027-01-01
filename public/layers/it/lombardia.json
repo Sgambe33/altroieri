@@ -1,0 +1,284 @@
+{
+    "id": "IT-25",
+    "name": "Lombardia",
+    "bbox": [
+        8.5,
+        44.68,
+        11.43,
+        46.64
+    ],
+    "services": {
+        "basemap-ortofoto2018-2019": {
+            "provider": "Lombardia",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://www.cartografia.servizirl.it/arcgis2/services/BaseMap/Ortofoto2018_2019/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemap-ortofoto2021": {
+            "provider": "Lombardia",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://www.cartografia.servizirl.it/arcgis5/services/BaseMap/Ortofoto2021/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemap-ortofoto2015utm32n": {
+            "provider": "Lombardia",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://www.cartografia.servizirl.it/arcgis2/services/BaseMap/ortofoto2015UTM32N/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemap-ortofoto2018-2019-wmts": {
+            "provider": "Lombardia",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://www.cartografia.servizirl.it/arcgis2/rest/services/BaseMap/Ortofoto2018_2019/ImageServer/WMTS/1.0.0/WMTSCapabilities.xml",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemap-ortofoto2018-2019-wmts-2": {
+            "provider": "Lombardia",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://www.cartografia.servizirl.it/arcgis2/rest/services/BaseMap/Ortofoto2018_2019/ImageServer/WMTS",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemap-ortofoto2021-wmts": {
+            "provider": "Lombardia",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://www.cartografia.servizirl.it/arcgis5/rest/services/BaseMap/Ortofoto2021/ImageServer/WMTS",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemap-ortofoto2024-wmts": {
+            "provider": "Lombardia",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://www.cartografia.servizirl.it/arcgis5/rest/services/BaseMap/Ortofoto2024/ImageServer/WMTS",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemap-ortofoto2003-wmts": {
+            "provider": "Lombardia",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://www.cartografia.servizirl.it/arcgis2/rest/services/BaseMap/ortofoto2003/ImageServer/WMTS",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "basemap-ortofoto2015utm32n-wmts": {
+            "provider": "Lombardia",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://www.cartografia.servizirl.it/arcgis2/rest/services/BaseMap/ortofoto2015UTM32N/ImageServer/WMTS",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-lo-basemap-ortofoto2018-2019-wmts",
+            "serviceId": "basemap-ortofoto2018-2019-wmts",
+            "layerName": "BaseMap_Ortofoto2018_2019",
+            "title": "BaseMap_Ortofoto2018_2019",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 2834827.0982252685,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.5,
+                44.68,
+                11.43,
+                46.64
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lo-basemap-ortofoto2018-2019-wmts-2",
+            "serviceId": "basemap-ortofoto2018-2019-wmts-2",
+            "layerName": "BaseMap_Ortofoto2018_2019",
+            "title": "BaseMap_Ortofoto2018_2019",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 2834827.0982252685,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.5,
+                44.68,
+                11.43,
+                46.64
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lo-basemap-ortofoto2021-wmts",
+            "serviceId": "basemap-ortofoto2021-wmts",
+            "layerName": "BaseMap_Ortofoto2021",
+            "title": "BaseMap_Ortofoto2021",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0287178,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.5,
+                44.68,
+                11.43,
+                46.64
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lo-basemap-ortofoto2024-wmts",
+            "serviceId": "basemap-ortofoto2024-wmts",
+            "layerName": "BaseMap_Ortofoto2024",
+            "title": "BaseMap_Ortofoto2024",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 559082264.0285016,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.5,
+                44.68,
+                11.43,
+                46.64
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lo-basemap-ortofoto2003-wmts",
+            "serviceId": "basemap-ortofoto2003-wmts",
+            "layerName": "BaseMap_ortofoto2003",
+            "title": "BaseMap_ortofoto2003",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 2834827.0982252685,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.5,
+                44.68,
+                11.43,
+                46.64
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lo-basemap-ortofoto2015utm32n-wmts",
+            "serviceId": "basemap-ortofoto2015utm32n-wmts",
+            "layerName": "BaseMap_ortofoto2015UTM32N",
+            "title": "BaseMap_ortofoto2015UTM32N",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 2834827.0982252685,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.5,
+                44.68,
+                11.43,
+                46.64
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lo-0",
+            "serviceId": "basemap-ortofoto2018-2019",
+            "layerName": "0",
+            "title": "Ortofoto2018_2019",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.5,
+                44.68,
+                11.43,
+                46.64
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lo-0-2",
+            "serviceId": "basemap-ortofoto2021",
+            "layerName": "0",
+            "title": "Ortofoto2021",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.5,
+                44.68,
+                11.43,
+                46.64
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-lo-ortofoto2015utm32n",
+            "serviceId": "basemap-ortofoto2015utm32n",
+            "layerName": "ortofoto2015UTM32N",
+            "title": "ortofoto2015UTM32N",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                8.5,
+                44.68,
+                11.43,
+                46.64
+            ],
+            "attribution": null
+        }
+    ]
+}

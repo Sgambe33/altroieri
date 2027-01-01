@@ -1,0 +1,882 @@
+{
+    "id": "IT-45",
+    "name": "Emilia-Romagna",
+    "bbox": [
+        9.2,
+        43.73,
+        12.76,
+        45.14
+    ],
+    "services": {
+        "apc-parmabaganza2023-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/APC_ParmaBaganza2023_RGB",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "apc-parmabaganza2023-rgb-2": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/apc_parmabaganza2023_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "apc-reno2021-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/apc_reno2021_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "apc-fiumi-2024-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/apc_fiumi_2024_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "agea2008-ir": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/agea2008_ir",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "agea2008-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/agea2008_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "agea2011-ir": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/agea2011_ir",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "agea2011-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/agea2011_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "agea2019-rgb-montecopiolo-sassofeltrio": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/agea2019_rgb_montecopiolo_sassofeltrio",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "agea2020-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/agea2020_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "agea2023-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/agea2023_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "apc-emg-202409-ndvi": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/apc_emg_202409_ndvi",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "apc-emg-202409-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/apc_emg_202409_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "apc-emg-202410-ndvi": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/apc_emg_202410_ndvi",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "apc-emg-202410-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/apc_emg_202410_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "cgr2018-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/CGR2018_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "cgr-copernicus230505-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/cgr_copernicus230505_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "cgr-emg-202305-ndvi": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/cgr_emg_202305_ndvi",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "cgr-emg-202305-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/cgr_emg_202305_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "cgr-emg-fiumi-202305-ndvi": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/cgr_emg_fiumi_202305_ndvi",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "cgr-emg-fiumi-202305-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/cgr_emg_fiumi_202305_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "comune-bo-2023-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/comune_bo_2023_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "comune-mo-2024-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/comune_mo_2024_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "rer2022-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/rer2022_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "rer2023-24-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/rer2023_24_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "rer2025-26-rgb": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/rer2025_26_rgb",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "rer-1976-78": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/rer_1976_78",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "volocosta1982": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/volocosta1982",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "volocosta1991": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/volocosta1991",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "volocosta1992": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/volocosta1992",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "volocosta2005": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/volocosta2005",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "volocostaraf": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/volocostaRAF",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "volocosta-lidar2019": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/volocosta_lidar2019",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "vologai1954": {
+            "provider": "Emilia-Romagna",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://servizigis.regione.emilia-romagna.it/wms/voloGAI1954",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-er-apc-parmabaganza2023-rgb",
+            "serviceId": "apc-parmabaganza2023-rgb",
+            "layerName": "APC_ParmaBaganza2023_RGB",
+            "title": "APC_ParmaBaganza2023_RGB",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-apc-parmabaganza2023-rgb-2",
+            "serviceId": "apc-parmabaganza2023-rgb-2",
+            "layerName": "APC_ParmaBaganza2023_RGB",
+            "title": "APC_ParmaBaganza2023_RGB",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-apc-reno2021-rgb",
+            "serviceId": "apc-reno2021-rgb",
+            "layerName": "APC_Reno2021_RGB",
+            "title": "APC_Reno2021_RGB",
+            "year": 2021,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-apc-fiumi-2024-rgb",
+            "serviceId": "apc-fiumi-2024-rgb",
+            "layerName": "APC_fiumi_2024_RGB",
+            "title": "APC_fiumi_2024_RGB",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "fluvial",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-agea2008-rgb",
+            "serviceId": "agea2008-rgb",
+            "layerName": "Agea2008_RGB",
+            "title": "Agea2008_RGB",
+            "year": 2008,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-agea2011-rgb",
+            "serviceId": "agea2011-rgb",
+            "layerName": "Agea2011_RGB",
+            "title": "Agea2011_RGB",
+            "year": 2011,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-agea2019-rgb-montecopiolo-sassofeltrio",
+            "serviceId": "agea2019-rgb-montecopiolo-sassofeltrio",
+            "layerName": "Agea2019_RGB_Montecopiolo_Sassofeltrio",
+            "title": "Agea2019_RGB_Montecopiolo_Sassofeltrio",
+            "year": 2019,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-agea2020-rgb",
+            "serviceId": "agea2020-rgb",
+            "layerName": "Agea2020_RGB",
+            "title": "Agea2020_RGB",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-agea2023-rgb",
+            "serviceId": "agea2023-rgb",
+            "layerName": "Agea2023_RGB",
+            "title": "Agea2023_RGB",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-apc-emg-202410-rgb",
+            "serviceId": "apc-emg-202410-rgb",
+            "layerName": "Apc_emg_202410_rgb",
+            "title": "Apc_emg_202410_rgb",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-cgr2018-rgb",
+            "serviceId": "cgr2018-rgb",
+            "layerName": "Cgr2018_RGB",
+            "title": "Cgr2018_RGB",
+            "year": 2018,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-cgr-copernicus230505-rgb",
+            "serviceId": "cgr-copernicus230505-rgb",
+            "layerName": "Cgr_Copernicus230505_RGB",
+            "title": "Cgr_Copernicus230505_RGB",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-cgr-emg-202305-rgb",
+            "serviceId": "cgr-emg-202305-rgb",
+            "layerName": "Cgr_emg_202305_RGB",
+            "title": "Cgr_emg_202305_RGB",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-cgr-emg-fiumi-202305-rgb",
+            "serviceId": "cgr-emg-fiumi-202305-rgb",
+            "layerName": "Cgr_emg_fiumi_202305_RGB",
+            "title": "Cgr_emg_fiumi_202305_RGB",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "fluvial",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-comune-bo-2023-rgb",
+            "serviceId": "comune-bo-2023-rgb",
+            "layerName": "Comune_BO_2023_RGB",
+            "title": "Comune_BO_2023_RGB",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-comune-mo-2024-rgb",
+            "serviceId": "comune-mo-2024-rgb",
+            "layerName": "Comune_MO_2024_RGB",
+            "title": "Comune_MO_2024_RGB",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-rer2022-rgb",
+            "serviceId": "rer2022-rgb",
+            "layerName": "RER2022_RGB",
+            "title": "RER2022_RGB",
+            "year": 2022,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-rer2023-24-rgb",
+            "serviceId": "rer2023-24-rgb",
+            "layerName": "RER2023_24_RGB",
+            "title": "RER2023_24_RGB",
+            "year": 2024,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-rer2025-26-rgb",
+            "serviceId": "rer2025-26-rgb",
+            "layerName": "RER2025_26_RGB",
+            "title": "RER2025_26_RGB",
+            "year": 2025,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-rer-1976-78",
+            "serviceId": "rer-1976-78",
+            "layerName": "RER_1976_78",
+            "title": "RER_1976_78",
+            "year": 1977,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-volocosta1982",
+            "serviceId": "volocosta1982",
+            "layerName": "VoloCosta1982",
+            "title": "VoloCosta1982",
+            "year": 1982,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "coastal",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-volocosta1991",
+            "serviceId": "volocosta1991",
+            "layerName": "VoloCosta1991",
+            "title": "VoloCosta1991",
+            "year": 1991,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "coastal",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-volocosta1992",
+            "serviceId": "volocosta1992",
+            "layerName": "VoloCosta1992",
+            "title": "VoloCosta1992",
+            "year": 1992,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "coastal",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-volocosta2005",
+            "serviceId": "volocosta2005",
+            "layerName": "VoloCosta2005",
+            "title": "VoloCosta2005",
+            "year": 2005,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "coastal",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-volocosta-lidar2019",
+            "serviceId": "volocosta-lidar2019",
+            "layerName": "VoloCosta_Lidar2019",
+            "title": "VoloCosta_Lidar2019",
+            "year": 2019,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "coastal",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-er-vologai1954",
+            "serviceId": "vologai1954",
+            "layerName": "VoloGAI1954",
+            "title": "VoloGAI1954",
+            "year": 1954,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                9.2,
+                43.73,
+                12.76,
+                45.14
+            ],
+            "attribution": null
+        }
+    ]
+}

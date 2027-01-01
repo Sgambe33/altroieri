@@ -1,0 +1,44 @@
+{
+    "id": "IT-82",
+    "name": "Sicilia",
+    "bbox": [
+        12.42,
+        36.64,
+        15.65,
+        38.81
+    ],
+    "services": {
+        "ortofoto-ortofoto-it2000": {
+            "provider": "Sicilia",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://map.sitr.regione.sicilia.it/gis/services/ortofoto/Ortofoto_IT2000/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-si-0",
+            "serviceId": "ortofoto-ortofoto-it2000",
+            "layerName": "0",
+            "title": "Ortofoto_IT2000",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                12.42,
+                36.64,
+                15.65,
+                38.81
+            ],
+            "attribution": null
+        }
+    ]
+}

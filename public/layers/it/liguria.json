@@ -1,0 +1,270 @@
+{
+    "id": "IT-42",
+    "name": "Liguria",
+    "bbox": [
+        7.5,
+        43.77,
+        10.07,
+        44.67
+    ],
+    "services": {
+        "m11": {
+            "provider": "Liguria",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://geoservizi.regione.liguria.it/geoserver/M11/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "m383": {
+            "provider": "Liguria",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://geoservizi.regione.liguria.it/geoserver/M383/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "m385": {
+            "provider": "Liguria",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://geoservizi.regione.liguria.it/geoserver/M385/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "m430": {
+            "provider": "Liguria",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://geoservizi.regione.liguria.it/geoserver/M430/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ctc-orto-2018-tif2000": {
+            "provider": "Liguria",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://mappe.comune.genova.it/geoserver/CTC/orto_2018_tif2000/wms",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ctc-orto-2021-tif": {
+            "provider": "Liguria",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://mappe.comune.genova.it/geoserver/CTC/orto_2021_tif/wms",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-li-l1070",
+            "serviceId": "m11",
+            "layerName": "L1070",
+            "title": "Ortofoto 1986 BN sc. 1:10000",
+            "year": 1986,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": false,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                7.5,
+                43.77,
+                10.07,
+                44.67
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-li-r-liguri-d-11",
+            "serviceId": "m11",
+            "layerName": "r_liguri:D.11",
+            "title": "Ortofotocarta Regionale sc. 1:10000 (B/N) - 1986",
+            "year": 1986,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": false,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                7.5,
+                43.77,
+                10.07,
+                44.67
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-li-l513",
+            "serviceId": "m383",
+            "layerName": "L513",
+            "title": "Ortofoto 1:2000 febbraio 2002",
+            "year": 2000,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                7.5,
+                43.77,
+                10.07,
+                44.67
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-li-l673",
+            "serviceId": "m430",
+            "layerName": "L673",
+            "title": "Ortofoto 1:2000 ottobre 2003",
+            "year": 2000,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                7.5,
+                43.77,
+                10.07,
+                44.67
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-li-l591",
+            "serviceId": "m385",
+            "layerName": "L591",
+            "title": "Ortofoto 1:2000 settembre 2002",
+            "year": 2000,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                7.5,
+                43.77,
+                10.07,
+                44.67
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-li-r-liguri-d-385",
+            "serviceId": "m385",
+            "layerName": "r_liguri:D.385",
+            "title": "Ortofoto digitale a colori Parco di Portofino sc. 1:2000 - volo del 10 settembre 2002",
+            "year": 2000,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                7.5,
+                43.77,
+                10.07,
+                44.67
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-li-r-liguri-d-430",
+            "serviceId": "m430",
+            "layerName": "r_liguri:D.430",
+            "title": "Ortofoto digitale a colori Parco di Portofino sc. 1:2000 - volo del 16 ottobre 2003",
+            "year": 2000,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                7.5,
+                43.77,
+                10.07,
+                44.67
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-li-r-liguri-d-383",
+            "serviceId": "m383",
+            "layerName": "r_liguri:D.383",
+            "title": "Ortofoto digitale a colori Parco di Portofino sc. 1:2000 - volo del 22 febbraio 2002",
+            "year": 2000,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                7.5,
+                43.77,
+                10.07,
+                44.67
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-li-orto-2018-tif2000",
+            "serviceId": "ctc-orto-2018-tif2000",
+            "layerName": "orto_2018_tif2000",
+            "title": "FOTO AEREE 2018 SCALA 1:2000",
+            "year": 2018,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                7.5,
+                43.77,
+                10.07,
+                44.67
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-li-orto-2021-tif",
+            "serviceId": "ctc-orto-2021-tif",
+            "layerName": "orto_2021_tif",
+            "title": "Foto aeree 2021",
+            "year": 2021,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                7.5,
+                43.77,
+                10.07,
+                44.67
+            ],
+            "attribution": null
+        }
+    ]
+}

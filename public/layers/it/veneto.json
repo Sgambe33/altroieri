@@ -1,0 +1,677 @@
+{
+    "id": "IT-34",
+    "name": "Veneto",
+    "bbox": [
+        10.62,
+        44.79,
+        13.1,
+        46.68
+    ],
+    "services": {
+        "cmve": {
+            "provider": "Veneto",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://catalogogis.cittametropolitana.ve.it/geoserver/cmve/wms",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "gaia": {
+            "provider": "Veneto",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://gaia.arpa.veneto.it/geoserver/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "idt2-geoserver": {
+            "provider": "Veneto",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://idt2-geoserver.regione.veneto.it/geoserver/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "idt2-geoserver-2": {
+            "provider": "Veneto",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://idt2-geoserver.regione.veneto.it/geoserver/wms",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "gwc-wmts": {
+            "provider": "Veneto",
+            "type": "WMTS",
+            "version": "1.0.0",
+            "url": "https://idt2.regione.veneto.it/gwc/service/wmts",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-ve-geonode-ortofoto2012",
+            "serviceId": "gaia",
+            "layerName": "geonode:Ortofoto2012",
+            "title": "Ortofoto AGEA 2012",
+            "year": 2012,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-geonode-ortomosaico-veneto-2023-utm32-comp2",
+            "serviceId": "gaia",
+            "layerName": "geonode:ortomosaico_veneto_2023_utm32_comp2",
+            "title": "Mosaico Triplesat 2023",
+            "year": 2023,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-orthophoto-2015-ecw",
+            "serviceId": "idt2-geoserver",
+            "layerName": "rv:OrthoPhoto_2015_ECW",
+            "title": "OrthoPhoto_2015_ECW",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-orthophoto-2015-ecw-2",
+            "serviceId": "idt2-geoserver-2",
+            "layerName": "rv:OrthoPhoto_2015_ECW",
+            "title": "OrthoPhoto_2015_ECW",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-orthophoto-2015-pyramid",
+            "serviceId": "idt2-geoserver",
+            "layerName": "rv:OrthoPhoto_2015_pyramid",
+            "title": "OrthoPhoto_2015_pyramid",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-orthophoto-2015-pyramid-2",
+            "serviceId": "idt2-geoserver-2",
+            "layerName": "rv:OrthoPhoto_2015_pyramid",
+            "title": "OrthoPhoto_2015_pyramid",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-orthophoto-pyramid-2007-old",
+            "serviceId": "idt2-geoserver",
+            "layerName": "rv:OrthoPhoto_Pyramid_2007_old",
+            "title": "OrthoPhoto_Pyramid_2007_old",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-orthophoto-pyramid-2007-old-2",
+            "serviceId": "idt2-geoserver-2",
+            "layerName": "rv:OrthoPhoto_Pyramid_2007_old",
+            "title": "OrthoPhoto_Pyramid_2007_old",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-ortofoto2014",
+            "serviceId": "cmve",
+            "layerName": "Ortofoto2014",
+            "title": "Ortofoto2014",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-ortofoto2018",
+            "serviceId": "cmve",
+            "layerName": "Ortofoto2018",
+            "title": "Ortofoto2018",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-ortofoto2018-veneto",
+            "serviceId": "idt2-geoserver",
+            "layerName": "rv:Ortofoto2018_Veneto",
+            "title": "Ortofoto2018_Veneto",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-ortofoto2018-veneto-2",
+            "serviceId": "idt2-geoserver-2",
+            "layerName": "rv:Ortofoto2018_Veneto",
+            "title": "Ortofoto2018_Veneto",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-ortofoto-2021",
+            "serviceId": "idt2-geoserver",
+            "layerName": "rv:ortofoto_2021",
+            "title": "ortofoto_2021",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-ortofoto-2021-2",
+            "serviceId": "idt2-geoserver-2",
+            "layerName": "rv:ortofoto_2021",
+            "title": "ortofoto_2021",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-ortofoto-2021-wmts",
+            "serviceId": "gwc-wmts",
+            "layerName": "ortofoto_2021",
+            "title": "ortofoto_2021",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 559082263.9508929,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-ortofoto-agea-2024",
+            "serviceId": "idt2-geoserver",
+            "layerName": "rv:ortofoto_agea_2024",
+            "title": "ortofoto_agea_2024",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-ortofoto-agea-2024-2",
+            "serviceId": "idt2-geoserver-2",
+            "layerName": "rv:ortofoto_agea_2024",
+            "title": "ortofoto_agea_2024",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-ortofoto-agea-full-2024",
+            "serviceId": "idt2-geoserver",
+            "layerName": "rv:ortofoto_agea_full_2024",
+            "title": "ortofoto_agea_full_2024",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 50000,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-ortofoto-agea-full-2024-2",
+            "serviceId": "idt2-geoserver-2",
+            "layerName": "rv:ortofoto_agea_full_2024",
+            "title": "ortofoto_agea_full_2024",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 50000,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-ortofoto-agea-overview-2024",
+            "serviceId": "idt2-geoserver",
+            "layerName": "rv:ortofoto_agea_overview_2024",
+            "title": "ortofoto_agea_overview_2024",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-ortofoto-agea-overview-2024-2",
+            "serviceId": "idt2-geoserver-2",
+            "layerName": "rv:ortofoto_agea_overview_2024",
+            "title": "ortofoto_agea_overview_2024",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-orthophoto-2012-pyramid-wmts",
+            "serviceId": "gwc-wmts",
+            "layerName": "rv:OrthoPhoto_2012_pyramid",
+            "title": "rv:OrthoPhoto_2012_pyramid",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 559082263.9508929,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-orthophoto-2015-pyramid-wmts",
+            "serviceId": "gwc-wmts",
+            "layerName": "rv:OrthoPhoto_2015_pyramid",
+            "title": "rv:OrthoPhoto_2015_pyramid",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 559082263.9508929,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-orthophoto-pyramid-2007-wmts",
+            "serviceId": "gwc-wmts",
+            "layerName": "rv:OrthoPhoto_Pyramid_2007",
+            "title": "rv:OrthoPhoto_Pyramid_2007",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 559082263.9508929,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-ortofoto2018-veneto-wmts",
+            "serviceId": "gwc-wmts",
+            "layerName": "rv:Ortofoto2018_Veneto",
+            "title": "rv:Ortofoto2018_Veneto",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 559082263.9508929,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-ortofoto-agea-2024-wmts",
+            "serviceId": "gwc-wmts",
+            "layerName": "rv:ortofoto_agea_2024",
+            "title": "rv:ortofoto_agea_2024",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": 559082263.9508929,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-triplesat-ortomosaico-veneto-2021",
+            "serviceId": "idt2-geoserver",
+            "layerName": "rv:triplesat_ortomosaico_veneto_2021",
+            "title": "triplesat_ortomosaico_veneto_2021",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-triplesat-ortomosaico-veneto-2021-2",
+            "serviceId": "idt2-geoserver-2",
+            "layerName": "rv:triplesat_ortomosaico_veneto_2021",
+            "title": "triplesat_ortomosaico_veneto_2021",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-triplesat-ortomosaico-veneto-2022",
+            "serviceId": "idt2-geoserver",
+            "layerName": "rv:triplesat_ortomosaico_veneto_2022",
+            "title": "triplesat_ortomosaico_veneto_2022",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-triplesat-ortomosaico-veneto-2022-2",
+            "serviceId": "idt2-geoserver-2",
+            "layerName": "rv:triplesat_ortomosaico_veneto_2022",
+            "title": "triplesat_ortomosaico_veneto_2022",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-triplesat-ortomosaico-veneto-2023",
+            "serviceId": "idt2-geoserver",
+            "layerName": "rv:triplesat_ortomosaico_veneto_2023",
+            "title": "triplesat_ortomosaico_veneto_2023",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-ve-rv-triplesat-ortomosaico-veneto-2023-2",
+            "serviceId": "idt2-geoserver-2",
+            "layerName": "rv:triplesat_ortomosaico_veneto_2023",
+            "title": "triplesat_ortomosaico_veneto_2023",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.62,
+                44.79,
+                13.1,
+                46.68
+            ],
+            "attribution": null
+        }
+    ]
+}

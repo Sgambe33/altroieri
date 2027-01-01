@@ -1,0 +1,262 @@
+{
+    "id": "IT-55",
+    "name": "Umbria",
+    "bbox": [
+        11.89,
+        42.36,
+        13.26,
+        43.62
+    ],
+    "services": {
+        "ortofoto-ortofoto1997": {
+            "provider": "Umbria",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://maps.regione.umbria.it/server/services/ORTOFOTO/ORTOFOTO1997/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-ortofoto2000": {
+            "provider": "Umbria",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://maps.regione.umbria.it/server/services/ORTOFOTO/ORTOFOTO2000/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-ortofoto2005": {
+            "provider": "Umbria",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://maps.regione.umbria.it/server/services/ORTOFOTO/ORTOFOTO2005/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-ortofoto2008": {
+            "provider": "Umbria",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://maps.regione.umbria.it/server/services/ORTOFOTO/ORTOFOTO2008/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-ortofoto2011": {
+            "provider": "Umbria",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://maps.regione.umbria.it/server/services/ORTOFOTO/ORTOFOTO2011/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-ortofoto2020": {
+            "provider": "Umbria",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://maps.regione.umbria.it/server/services/ORTOFOTO/ORTOFOTO2020/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "ortofoto-ortofoto-2013-dbt10k-tevere-trasimeno": {
+            "provider": "Umbria",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://maps.regione.umbria.it/server/services/ORTOFOTO/ORTOFOTO_2013_DBT10K_TEVERE_TRASIMENO/ImageServer/WMSServer",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-um-0",
+            "serviceId": "ortofoto-ortofoto1997",
+            "layerName": "0",
+            "title": "ORTOFOTO1997",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.89,
+                42.36,
+                13.26,
+                43.62
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-um-0-2",
+            "serviceId": "ortofoto-ortofoto2000",
+            "layerName": "0",
+            "title": "ORTOFOTO2000",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.89,
+                42.36,
+                13.26,
+                43.62
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-um-0-3",
+            "serviceId": "ortofoto-ortofoto2005",
+            "layerName": "0",
+            "title": "ORTOFOTO2005",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.89,
+                42.36,
+                13.26,
+                43.62
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-um-0-4",
+            "serviceId": "ortofoto-ortofoto2008",
+            "layerName": "0",
+            "title": "ORTOFOTO2008",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.89,
+                42.36,
+                13.26,
+                43.62
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-um-0-5",
+            "serviceId": "ortofoto-ortofoto2011",
+            "layerName": "0",
+            "title": "ORTOFOTO2011",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.89,
+                42.36,
+                13.26,
+                43.62
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-um-ortofoto2011-none",
+            "serviceId": "ortofoto-ortofoto2011",
+            "layerName": "ORTOFOTO2011:None",
+            "title": "ORTOFOTO2011:None",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.89,
+                42.36,
+                13.26,
+                43.62
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-um-ortofoto2011-raster-stretch-none",
+            "serviceId": "ortofoto-ortofoto2011",
+            "layerName": "ORTOFOTO2011:Raster stretch none",
+            "title": "ORTOFOTO2011:Raster stretch none",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.89,
+                42.36,
+                13.26,
+                43.62
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-um-0-6",
+            "serviceId": "ortofoto-ortofoto2020",
+            "layerName": "0",
+            "title": "ORTOFOTO2020",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.89,
+                42.36,
+                13.26,
+                43.62
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-um-0-7",
+            "serviceId": "ortofoto-ortofoto-2013-dbt10k-tevere-trasimeno",
+            "layerName": "0",
+            "title": "ORTOFOTO_2013_DBT10K_TEVERE_TRASIMENO",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                11.89,
+                42.36,
+                13.26,
+                43.62
+            ],
+            "attribution": null
+        }
+    ]
+}

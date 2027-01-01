@@ -1,0 +1,63 @@
+{
+    "id": "IT-36",
+    "name": "Friuli Venezia Giulia",
+    "bbox": [
+        12.31,
+        45.58,
+        13.92,
+        46.65
+    ],
+    "services": {
+        "ortofoto": {
+            "provider": "Friuli Venezia Giulia",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://irdat-ortofoto.regione.fvg.it/geoserver/ortofoto/ows",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-fv-ortofoto2012",
+            "serviceId": "ortofoto",
+            "layerName": "ortofoto2012",
+            "title": "Ortofoto 2012 20cm Protezione Civile",
+            "year": 2012,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                12.31,
+                45.58,
+                13.92,
+                46.65
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-fv-trueorto-fvg-1720",
+            "serviceId": "ortofoto",
+            "layerName": "trueorto_FVG_1720",
+            "title": "TrueOrtofoto FVG 2020",
+            "year": 2020,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                12.31,
+                45.58,
+                13.92,
+                46.65
+            ],
+            "attribution": null
+        }
+    ]
+}

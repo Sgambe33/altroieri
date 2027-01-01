@@ -1,0 +1,74 @@
+{
+    "id": "IT-TN",
+    "name": "Trentino-Alto Adige / Trento",
+    "bbox": [
+        10.45,
+        45.67,
+        11.96,
+        46.53
+    ],
+    "services": {
+        "stem-ecw-rgb-2015": {
+            "provider": "Trentino-Alto Adige / Trento",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://siat.provincia.tn.it/geoserver/stem/ecw-rgb-2015/wms",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        },
+        "stem-ofdtn94": {
+            "provider": "Trentino-Alto Adige / Trento",
+            "type": "WMS",
+            "version": "1.3.0",
+            "url": "https://siat.provincia.tn.it/geoserver/stem/ofdtn94/wms",
+            "format": "image/png",
+            "crs": [
+                "EPSG:3857",
+                "EPSG:4326"
+            ]
+        }
+    },
+    "layers": [
+        {
+            "id": "it-tn-ecw-rgb-2015",
+            "serviceId": "stem-ecw-rgb-2015",
+            "layerName": "ecw-rgb-2015",
+            "title": "ecw-rgb-2015",
+            "year": 2015,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": true,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.45,
+                45.67,
+                11.96,
+                46.53
+            ],
+            "attribution": null
+        },
+        {
+            "id": "it-tn-ofdtn94",
+            "serviceId": "stem-ofdtn94",
+            "layerName": "ofdtn94",
+            "title": "ofdtn94",
+            "year": null,
+            "scale": null,
+            "maxScaleDenominator": null,
+            "color": null,
+            "place": null,
+            "coverage": "regional",
+            "bbox": [
+                10.45,
+                45.67,
+                11.96,
+                46.53
+            ],
+            "attribution": null
+        }
+    ]
+}
