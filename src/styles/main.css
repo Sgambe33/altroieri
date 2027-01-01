@@ -11,8 +11,27 @@ body {
   margin: 0;
 }
 
+.map-area {
+  position: relative;
+  height: 100dvh;
+  overflow: hidden;
+  transition: height 0.3s ease-in-out;
+}
+
+.map-area.with-sheet {
+  height: 38dvh;
+}
+
+.layer-sheet {
+  position: relative;
+  z-index: 11;
+  height: calc(62dvh + 24px);
+  margin-top: -24px;
+  overflow: hidden;
+}
+
 #map {
-  position: fixed;
+  position: absolute;
   inset: 0;
   background: #cfd8dc;
 }
@@ -38,6 +57,37 @@ body {
   left: 1rem;
   bottom: 1rem;
   z-index: 10;
+}
+
+#map .ol-scale-bar {
+  left: 1rem;
+  bottom: 5rem;
+  pointer-events: none;
+}
+
+#map .ol-scale-bar-inner > :not(.ol-scale-text) {
+  display: none;
+}
+
+#map .ol-scale-bar .ol-scale-text {
+  position: static;
+  width: auto !important;
+  padding: 4px 10px;
+  border: 1px solid rgba(var(--v-theme-on-surface), 0.14);
+  border-radius: 999px;
+  background: rgb(var(--v-theme-surface));
+  color: rgb(var(--v-theme-on-surface));
+  box-shadow: 0 1px 3px rgb(0 0 0 / 20%);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25rem;
+  text-shadow: none;
+  white-space: nowrap;
+}
+
+.map-area.with-sheet #map .ol-scale-bar {
+  bottom: calc(24px + 1rem);
 }
 
 #tools {
@@ -111,10 +161,18 @@ body {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  max-width: none; /* Vuetify's max-width: 100% would resolve to the 2px divider */
+  max-width: none;
+  /* Vuetify's max-width: 100% would resolve to the 2px divider */
   z-index: 6;
 }
 
 .rotate {
   rotate: 90deg;
+}
+
+
+.v-navigation-drawer,
+.v-main {
+  transition-duration: 300ms !important;
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1) !important;
 }
