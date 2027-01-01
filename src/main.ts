@@ -22,6 +22,9 @@ export const router = createRouter({
 })
 
 const vuetify = createVuetify({
+  theme: {
+    defaultTheme: 'light'
+  },
   icons: {
     defaultSet: 'md',
     aliases,
