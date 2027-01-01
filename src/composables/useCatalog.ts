@@ -7,7 +7,7 @@ export function useCatalog() {
     async function loadCatalog() {
         if (catalog.value) return
 
-        const response = await fetch('/catalog.json')
+        const response = await fetch(`${import.meta.env.BASE_URL}catalog.json`)
 
         if (!response.ok) {
             throw new Error(`HTTP ${response.status}`)

@@ -22,7 +22,9 @@ export function useLayers() {
         error.value = null
 
         try {
-            const response = await fetch(source)
+            const base = new URL(import.meta.env.BASE_URL, window.location.origin)
+            const url = new URL(source.replace(/^\/(?!\/)/, ''), base)
+            const response = await fetch(url)
 
             if (!response.ok) {
                 throw new Error(`HTTP ${response.status}`)

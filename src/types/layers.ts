@@ -34,7 +34,7 @@ export interface Layer {
     maxScaleDenominator: number | null
     color: boolean | null
     place: string | null
-    coverage: 'national' | 'regional' | 'local'
+    coverage: 'national' | 'regional' | 'local' | 'partial' | 'coastal' | 'fluvial'
     bbox: BBox
     attribution: string | null
     extents?: CoverageExtent[]
